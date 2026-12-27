@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moon Styling</title>
+<meta name="claude:search" content="Online fashion shop for Moon Styling in Lakhimpur Kheri, India, laid out like a big Indian fashion marketplace. Shoppers browse men, women and kids, filter by price, colour and occasion, shop from a reels feed or by the code shown in a video, and send orders on WhatsApp. A seller page makes Instagram posts, stories and YouTube thumbnails with captions. White page, magenta accent, large product photos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#211a2b;--soft:#625a6d;--line:#e8e4ec;--tile:#f5f3f6;--pop:#c9105f;--deep:#3b1240;--off:#b8430a;--ok:#0b7a53;--g:max(16px,3vw)}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}ul{list-style:none}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}
+:focus-visible{outline:3px solid var(--pop);outline-offset:2px}
+h1{font-size:clamp(28px,3.4vw,42px);line-height:1.12;font-weight:700}h2{font-size:clamp(24px,2.6vw,34px);line-height:1.15;font-weight:700}h3{font-size:18px;line-height:1.25;font-weight:600}
+small{font-size:14px}.soft{color:var(--soft)}
+.w{max-width:1320px;margin:auto;padding-inline:var(--g)}.sec{padding-block:clamp(28px,4vw,52px)}.hd{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:20px}.hd a{flex:none}.hd a,.lnk{color:var(--pop);font-weight:600;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 24px;border-radius:6px;background:var(--pop);color:#fff;font-weight:600;text-align:center}.btn:hover{background:#a90c4f}.btn.alt{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px #b9b2c2}.btn.alt:hover{box-shadow:inset 0 0 0 2px var(--ink)}.btn.wa{background:#0b7a53}.btn.wa:hover{background:#086341}.btn.full{width:100%}
+.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}.on .ic.h,.ic.h.on{fill:var(--pop);stroke:var(--pop)}
+input[type=text],input[type=search],input[type=tel],input[type=url],select,textarea{width:100%;min-height:48px;border:1px solid #b9b2c2;border-radius:6px;padding:8px 12px;background:#fff;font-size:16px}textarea{resize:vertical}label.f{display:grid;gap:4px;font-weight:500}
+
+header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 2px 12px #211a2b14}
+header .w{display:flex;align-items:center;gap:clamp(12px,2vw,28px);height:72px;max-width:1440px}
+.logo{display:flex;align-items:center;gap:8px;font-size:22px;font-weight:700;line-height:1;white-space:nowrap}.logo svg{width:36px;height:36px}
+nav.top{display:flex;height:100%}nav.top>div{height:100%}nav.top>div>a{display:flex;align-items:center;height:100%;padding:0 12px;font-weight:600;border-bottom:4px solid transparent;white-space:nowrap}nav.top>div:hover>a,nav.top>div:focus-within>a{border-color:var(--pop)}
+.mega{position:absolute;left:0;right:0;top:72px;background:#fff;box-shadow:0 16px 24px #211a2b1f;display:none;border-top:1px solid var(--line)}nav.top>div:hover .mega,nav.top>div:focus-within .mega{display:block}.mega .w{height:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:32px;padding-block:24px;align-items:start}.mega b{display:block;color:var(--pop);margin-bottom:6px}.mega ul a{display:block;padding:5px 0}.mega ul a:hover{color:var(--pop)}
+.sr{flex:1;position:relative;max-width:520px;margin-left:auto}.sr .ic{position:absolute;left:12px;top:10px;color:var(--soft)}.sr input{padding-left:46px;min-height:44px;background:var(--tile);border-color:var(--tile)}.sr input:focus{background:#fff;border-color:#b9b2c2}
+.sug{position:absolute;top:48px;left:0;right:0;background:#fff;box-shadow:0 10px 28px #211a2b2e;border-radius:6px;overflow:hidden}.sug a{display:flex;gap:12px;align-items:center;padding:8px 12px;min-height:48px}.sug a:hover{background:var(--tile)}.sug img{width:38px;height:48px;object-fit:cover}
+.ics{display:flex;gap:4px}.ics a{position:relative;display:grid;justify-items:center;min-width:56px;font-size:14px;font-weight:600;line-height:1.2;padding:4px}.n{position:absolute;top:-2px;right:8px;min-width:20px;height:20px;border-radius:10px;background:var(--pop);color:#fff;font-size:13px;line-height:20px;text-align:center;padding:0 5px}.n:empty{display:none}
+.tabs{display:none}
+.hello{background:var(--deep);color:#fff}.hello .w{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding-block:8px}.hello button{min-height:44px;text-decoration:underline}
+
+.cir{display:flex;gap:clamp(10px,2vw,26px);overflow-x:auto;padding-block:20px 16px;scrollbar-width:none}.cir a{flex:1 0 84px;text-align:center;font-weight:500;line-height:1.2}.cir i{display:block;aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--c);margin-bottom:8px;max-width:112px;margin-inline:auto}.cir img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}.cir img.c{object-fit:contain;padding:14%;mix-blend-mode:multiply}
+.hero{position:relative}.sl{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.sl>a{flex:0 0 100%;scroll-snap-align:center;background:var(--c);color:var(--k,var(--ink));height:clamp(320px,36vw,480px);position:relative;overflow:hidden}
+.sl .w{height:100%;display:flex;align-items:center;position:relative}.sl .t{position:relative;z-index:2;width:44%}.sl h1,.sl h2{font-size:clamp(30px,4.4vw,58px);line-height:1.08;font-weight:700}.sl p{font-size:clamp(16px,1.5vw,20px);margin:10px 0 20px;max-width:34ch}.sl .btn{background:var(--k,var(--ink));color:var(--c)}
+.sl .p{position:absolute;right:0;bottom:0;top:0;width:54%}.sl .p img{position:absolute;bottom:0;height:var(--h);left:var(--x);transform:translateX(-50%);max-width:none}.sl .p::before{content:"";position:absolute;width:min(40vw,520px);aspect-ratio:1;border-radius:50%;background:var(--m);left:50%;top:50%;transform:translate(-50%,-46%);box-shadow:inset 40px -24px 0 var(--m2)}
+.ctl{position:absolute;bottom:14px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:2px;z-index:3}.ctl button{width:32px;height:44px;display:grid;place-items:center}.ctl i{width:10px;height:10px;border-radius:5px;background:#fff;box-shadow:0 0 0 1px #211a2b88}.ctl [aria-current=true] i{width:26px;background:var(--pop)}.ctl .ps{width:44px;background:#fff;border-radius:22px;margin-right:6px}
+.offers{display:grid;grid-template-columns:repeat(3,1fr);background:#fde3ec}.offers>*{padding:14px var(--g);text-align:center}.offers b{font-size:18px}.offers>*+*{border-left:2px dashed #fff}
+
+.row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(200px,1fr);gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:8px}.row>*{scroll-snap-align:start}
+.reel{position:relative;aspect-ratio:9/15;border-radius:12px;overflow:hidden;background:var(--c,var(--deep));display:block;width:100%;text-align:left;color:#fff}.reel>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.reel>img.c{object-fit:contain;background:#fff;padding:8%}.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(#211a2b99,transparent 24%,transparent 50%,#211a2bdd)}.reel>*{z-index:1}.reel>img{z-index:0}.src{position:absolute;top:12px;left:12px;display:flex;align-items:center;gap:6px;font-weight:600;z-index:2}.reel .cap{position:absolute;left:14px;right:14px;bottom:14px;z-index:2}.reel .cap b{display:block;font-size:18px;line-height:1.2}.pl{position:absolute;inset:0;margin:auto;width:56px;height:56px;border-radius:50%;background:#ffffffe6;color:var(--ink);display:grid;place-items:center;z-index:2}
+.code{background:var(--deep);color:#fff;border-radius:12px;display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center;padding:clamp(20px,3vw,36px);margin-top:20px}.code form{display:flex;gap:8px}.code input{color:var(--ink)}.code .btn{flex:none}
+.city{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-bottom:18px}.chip{flex:none;min-height:44px;padding:6px 18px;border-radius:22px;box-shadow:inset 0 0 0 1px #b9b2c2;font-weight:500;background:#fff}.chip[aria-pressed=true]{background:var(--ink);color:#fff;box-shadow:none}
+.cityb{display:grid;grid-template-columns:minmax(260px,1fr) 3fr;gap:20px}.cityb>div:first-child{background:var(--c);border-radius:12px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}.cityb .hi{font-size:clamp(30px,3.4vw,46px);line-height:1.15;font-weight:700}
+.g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 16px}.cityb .g{gap:16px}
+.card{position:relative}.ph{display:block;position:relative;aspect-ratio:3/4;background:var(--tile);overflow:hidden;border-radius:4px}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .25s}.ph img.c{object-fit:contain;padding:7%;mix-blend-mode:multiply}.ph img+img{opacity:0;background:var(--tile)}.ph img.c+img.c{mix-blend-mode:normal}
+@media(hover:hover){.card:hover .ph img+img{opacity:1}.card:hover{box-shadow:0 4px 18px #211a2b24}}
+.card .i{padding:10px 8px 12px}.card .i b{font-size:16px;line-height:1.2;display:block}.card .i span.d{display:block;color:var(--soft);line-height:1.3;margin:2px 0 4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pr{font-weight:700}.pr s{font-weight:400;color:var(--soft);margin:0 4px;font-size:14px}.pr em{font-style:normal;color:var(--off);font-weight:600;font-size:14px;white-space:nowrap}
+.hb{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center;z-index:1;box-shadow:0 1px 5px #211a2b2e}
+.cats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}.cats a{background:var(--c);border-radius:10px;padding:8px 8px 12px;text-align:center;line-height:1.25}.cats .ph{border-radius:6px;margin-bottom:10px;background:#fff}.cats b{display:block}.cats span.u{font-size:19px;font-weight:700}
+.bud{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.bud a{background:var(--c);border-radius:12px;padding:22px;line-height:1.1}.bud b{display:block;font-size:clamp(32px,4.4vw,56px)}
+.soc{background:var(--c);display:grid;grid-template-columns:1fr 1fr}.soc>div{padding:clamp(28px,4vw,56px) var(--g)}.soc>div:last-child{background:#ffd9c9}.soc p{margin:8px 0 18px;max-width:46ch}
+footer{background:var(--ink);color:#fff;padding-block:40px 28px}footer .gr{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:28px}footer a:not(.logo){display:block;padding:6px 0;min-height:32px}footer b{display:block;margin-bottom:6px}footer .cr{margin-top:28px;color:#d6cfde;font-size:14px;max-width:110ch}footer .cr a{display:inline;text-decoration:underline;padding:0}
+
+.crumb{padding-block:16px;color:var(--soft)}.crumb a:hover{color:var(--pop)}
+.ls{display:grid;grid-template-columns:236px 1fr;gap:28px;padding-bottom:48px}.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}.bar select{width:auto}.fl fieldset{border:0;border-bottom:1px solid var(--line);margin:0;padding:14px 0}.fl legend{font-weight:700;float:left;width:100%;margin-bottom:4px}.fl label{clear:both;display:flex;align-items:center;gap:10px;min-height:36px}.fl input[type=checkbox],.fl input[type=radio]{width:19px;height:19px;accent-color:var(--pop);flex:none}.fl label span{margin-left:auto;color:var(--soft);font-size:14px}.fl .sw{width:17px;height:17px;border-radius:50%;border:1px solid #b9b2c2;flex:none}input[type=range]{width:100%;accent-color:var(--pop);height:36px}
+.ap{display:flex;gap:8px;flex-wrap:wrap}.ap button{min-height:36px;padding:2px 14px;border-radius:18px;background:var(--tile)}.fb,.fc{display:none}
+.no{padding:48px 0;text-align:center;display:grid;gap:12px;justify-items:center}
+.pd{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(20px,3vw,44px);padding-bottom:40px;align-items:start}.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}.gal .ph:last-child:nth-child(odd){grid-column:1/-1;aspect-ratio:1}.inf{position:sticky;top:92px}.inf .big{font-size:26px;margin:12px 0 2px}.inf .big s{font-size:18px}.inf .big em{font-size:18px}
+.sz{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 18px}.sz button{min-width:52px;height:52px;border-radius:26px;padding:0 14px;box-shadow:inset 0 0 0 1px #b9b2c2;font-weight:600}.sz [aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--pop);color:var(--pop)}.two{display:grid;grid-template-columns:1.3fr 1fr;gap:10px;margin-bottom:10px}.blk{border-top:1px solid var(--line);padding:18px 0;margin-top:18px}.pin{display:flex;gap:8px;margin:8px 0}dl.sp{display:grid;grid-template-columns:auto 1fr;gap:4px 20px}dt{color:var(--soft)}table{border-collapse:collapse;width:100%;margin-top:8px}td,th{text-align:left;padding:6px 8px 6px 0;border-bottom:1px solid var(--line)}summary{font-weight:600;min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--pop)}
+.bg{display:grid;grid-template-columns:1.6fr 1fr;gap:32px;padding-block:24px 48px;align-items:start}.it{display:grid;grid-template-columns:110px 1fr auto;gap:16px;border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:12px}.it .ph{height:140px;aspect-ratio:auto}.it .q{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}.it select{width:auto;min-height:44px;padding-block:4px}.it .x{width:44px;height:44px;display:grid;place-items:center}
+.sum p,.sum label.r{display:flex;justify-content:space-between;gap:12px;padding:5px 0}.sum .tt{border-top:1px solid var(--line);margin-top:8px;padding-top:12px;font-size:20px;font-weight:700}.sum form,.sum .ff{display:grid;gap:10px;margin-block:12px}.sum label.r{justify-content:flex-start;align-items:center;min-height:44px}.sum input[type=radio]{width:20px;height:20px;accent-color:var(--pop)}.good{color:var(--ok);font-weight:600}
+.feed{height:calc(100dvh - 72px);overflow-y:auto;scroll-snap-type:y mandatory;background:#17111f;color:#fff}.fr{height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:grid;grid-template-columns:auto minmax(260px,360px);justify-content:center;align-items:center;gap:36px;padding:16px}.fr .reel{height:min(100%,760px);width:auto;aspect-ratio:9/16}.fr .reel .cap{right:20px}.fr .tag{display:grid;gap:12px}.mini{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;background:#fff;color:var(--ink);border-radius:8px;padding:8px}.mini .ph{width:64px}.mini .btn{padding:6px 14px;min-height:44px}.mini b{line-height:1.2;display:block}
+.play>img{animation:z 9s infinite}.play>img:nth-of-type(2){animation-delay:-6s}.play>img:nth-of-type(3){animation-delay:-3s}.play>img:only-of-type{animation:zz 9s infinite alternate ease-in-out}@keyframes z{0%{opacity:0;transform:scale(1)}6%,33%{opacity:1}40%,100%{opacity:0;transform:scale(1.1)}}@keyframes zz{to{transform:scale(1.12)}}
+.bio{max-width:480px;margin:auto;padding:36px 16px 56px;text-align:center;display:grid;gap:12px}.bio .logo{justify-self:center;font-size:30px}.bio .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px}.bio .ph b{position:absolute;left:6px;bottom:6px;background:#fff;border-radius:4px;padding:0 7px;font-size:14px}
+.sell{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;padding-bottom:52px;align-items:start}.sell canvas{width:100%;height:auto;max-height:74vh;object-fit:contain;background:var(--tile);border-radius:8px;display:block}.sell .ff{display:grid;gap:14px}.seg{display:flex;gap:8px;flex-wrap:wrap}.act{display:flex;gap:10px;flex-wrap:wrap}.act .btn{flex:1 1 160px}
+dialog{border:0;border-radius:12px;padding:24px;width:min(560px,calc(100vw - 32px));max-height:86vh;color:var(--ink)}dialog::backdrop{background:#211a2b99}.dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.dh button{width:44px;height:44px;display:grid;place-items:center}
+#ask{position:fixed;right:20px;bottom:20px;z-index:15;border-radius:26px;box-shadow:0 6px 20px #211a2b40}#toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:8px;padding:12px 20px;z-index:40;display:flex;gap:16px;align-items:center;width:max-content;max-width:calc(100vw - 32px)}#toast:empty{display:none}#toast a{font-weight:700;color:#ffb3d0}
+@media(max-width:1080px){nav.top{display:none}.ls{grid-template-columns:200px 1fr;gap:20px}.ls .g{grid-template-columns:repeat(3,1fr)}.cityb{grid-template-columns:1fr}.cats{grid-template-columns:repeat(4,1fr)}.sr{margin-left:0;max-width:none}}
+@media(max-width:760px){header .w{flex-wrap:wrap;height:auto;padding-block:8px;gap:4px 12px}.logo{font-size:20px}.logo svg{width:30px;height:30px}.ics{display:none}.sr{flex:0 0 100%}
+.tabs{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;background:#fff;box-shadow:0 -2px 12px #211a2b1f;z-index:20}.tabs a{display:grid;justify-items:center;padding:7px 2px 6px;font-size:13px;font-weight:500;line-height:1.3;position:relative}.tabs a[aria-current=page]{color:var(--pop)}.tabs .n{right:calc(50% - 24px);top:2px}body{padding-bottom:62px}#ask{bottom:76px;right:14px;width:52px;height:52px;padding:0;font-size:0;gap:0}.pl{bottom:28%}#toast{bottom:80px}
+.g,.ls .g{grid-template-columns:1fr 1fr;gap:16px 10px}.ls,.pd,.bg,.sell{grid-template-columns:minmax(0,1fr)}.cats{grid-template-columns:repeat(3,1fr);gap:8px}.cats span.u{font-size:16px}.cats b{font-size:15px}.bud{grid-template-columns:1fr 1fr}.soc,.code{grid-template-columns:1fr}.offers{grid-template-columns:1fr 1fr 1fr}.offers>*{padding:10px 8px;font-size:14px;line-height:1.3}.offers b{font-size:15px;display:block}
+.sl>a{height:460px}.sl .w{align-items:start;padding-top:24px}.sl .t{width:100%}.sl .p{width:100%;top:44%}.sl .p::before{width:74vw;transform:translate(-50%,-30%)}
+.fl{display:none}.fl.show{display:block;position:fixed;inset:0;background:#fff;z-index:30;overflow:auto;padding:16px 16px 84px}.fb{display:inline-flex}.fl.show .fc{display:flex;position:fixed;left:16px;right:16px;bottom:16px}.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--g)*-1)}.gal .ph{flex:0 0 86%;scroll-snap-align:center}.gal .ph:last-child:nth-child(odd){aspect-ratio:3/4}.gal .ph:only-child{flex-basis:100%}.inf{position:static}
+.feed{height:calc(100dvh - 156px)}.fr{grid-template-columns:1fr;gap:0;padding:0;position:relative}.fr .reel{height:100%;width:100%;aspect-ratio:auto;border-radius:0}.fr .reel .cap{bottom:120px;right:14px}.fr .tag{position:absolute;left:0;right:0;bottom:10px;display:flex;overflow-x:auto;padding-inline:12px;scrollbar-width:none;z-index:3}.fr .tag>h2,.fr .tag>p,.fr .tag>.btn{display:none}.fr .mini{flex:0 0 88%}
+footer .gr{grid-template-columns:1fr 1fr}footer .gr>:first-child{grid-column:1/-1}.it{grid-template-columns:84px 1fr auto;gap:10px}.it .ph{height:112px}.row{grid-auto-columns:minmax(164px,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.play>img:nth-of-type(n+2){display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="i-s"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></g><g id="i-h"><path d="M12 20S4 15 4 9.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 8 2.2C20 15 12 20 12 20z"/></g><g id="i-b"><path d="M5 8h14l1 12H4zM8.500 8a3.500 3.500 0 0 1 7 0"/></g><g id="i-p"><path d="M8 5.500v13l11-6.500z"/></g><g id="i-x"><path d="m6 6 12 12M18 6 6 18"/></g><g id="i-o"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></g><g id="i-g"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></g><g id="i-v"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="m10.500 9 4.500 3-4.500 3z"/></g><g id="i-c"><path d="M4 5h16v11H10l-5 4v-4H4z"/></g><g id="i-ps"><path d="M9 6v12M15 6v12"/></g><g id="i-ig"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.600"/><path d="M16.500 7.500v.01"/></g><g id="i-yt"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="m10.500 9.500 4 2.500-4 2.500z"/></g>
+<g id="mo"><circle cx="20" cy="20" r="19" fill="#c9105f"/><path d="M25 7.500A13.500 13.500 0 1 0 32.500 26 11.500 11.500 0 0 1 25 7.500z" fill="#fff"/><path d="m28 12 1.300 3.200L32.500 16.500l-3.200 1.300L28 21l-1.300-3.200-3.200-1.300 3.200-1.300z" fill="#ffd2e2"/></g></defs></svg>
+<header><div class="w"><a class="logo" href="#home"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#mo"/></svg>Moon Styling</a>
+<nav class="top" id="nav" aria-label="Main"></nav>
+<form class="sr" id="sf" role="search"><svg class="ic" viewBox="0 0 24 24"><use href="#i-s"/></svg><input type="search" id="q" aria-label="Search products or type a reel code" placeholder="Search kurta, saree or a code like MS40" autocomplete="off"><div class="sug" id="sug" hidden></div></form>
+<div class="ics"><a class="wl" href="#wishlist" aria-label="Wishlist"><svg class="ic" viewBox="0 0 24 24"><use href="#i-h"/></svg><span>Wishlist</span><i class="n" data-n="w"></i></a><a class="bagi" href="#bag"><svg class="ic" viewBox="0 0 24 24"><use href="#i-b"/></svg>Bag<i class="n" data-n="b"></i></a></div></div></header>
+<div class="hello" id="hello" hidden></div>
+<main id="app"></main>
+<footer><div class="w"><div class="gr"><div><a class="logo" href="#home"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#mo"/></svg>Moon Styling</a><p style="margin-top:12px">Lakhimpur Kheri, Uttar Pradesh<br><span lang="hi">लखीमपुर की पसंद, घर तक</span></p></div>
+<div><b>Shop</b><a href="#women">Women</a><a href="#men">Men</a><a href="#kids">Kids</a><a href="#shaadi">Shaadi</a></div><div><b>Watch and shop</b><a href="#live">Moon Live reels</a><a href="#links">Link in bio</a><a href="#lakhimpur">Lakhimpur style</a></div><div><b>For the shop owner</b><a href="#sell">Seller tools</a><a href="#bag">Test an order</a></div></div>
+<p class="cr">Test version: products, prices, offers and delivery times are samples. Photos: <a href="https://amazon-berkeley-objects.s3.amazonaws.com/index.html">Amazon Berkeley Objects</a> (CC BY 4.0, resized, some backgrounds removed) and Google’s Shrine demo (Apache 2.0). Sarees, men’s kurtas and kids’ ethnic sets are renders made from fabric photos. Not connected with Myntra.</p></div></footer>
+<nav class="tabs" id="tabs" aria-label="Quick links"></nav>
+<button class="btn" id="ask" data-a="ask" aria-label="Ask Moon for outfit ideas"><svg class="ic" viewBox="0 0 24 24"><use href="#i-c"/></svg>Ask Moon</button>
+<dialog id="dlg" aria-labelledby="dt"><div class="dh"><h2 id="dt">Ask Moon</h2><button data-a="close" aria-label="Close"><svg class="ic" viewBox="0 0 24 24"><use href="#i-x"/></svg></button></div>
+<form id="af" style="display:grid;gap:10px"><label class="f" for="aq">What are you dressing for?<textarea id="aq" rows="2" placeholder="Didi ki shaadi hai, budget ₹3,000"></textarea></label><button class="btn">Suggest an outfit</button></form><div id="ao" aria-live="polite"></div></dialog>
+<div id="toast" role="status"></div>
+<script>{
+/* ================= SHOP SETTINGS: change these first ================= */
+const SHOP={
+ name:'Moon Styling', city:'Lakhimpur Kheri',
+ site:'',            // your website address, used in product links
+ whatsapp:'',        // with country code and no plus sign, for example 919876543210
+ instagram:'',       // full https:// link to your profile
+ youtube:'',         // full https:// link to your channel
+ freeAbove:999, delivery:59,
+ coupons:{MOON10:{t:'10% off orders of ₹999 or more',min:999,pc:10},REEL100:{t:'₹100 off orders of ₹1,499 or more',min:1499,rs:100}},
+ /* true: a photo named my-photos/MS40.jpg replaces the demo photo of product MS40 */
+ myPhotos:false
+};
+/* id, name, category, for (w women, m men, u anyone, g girls, b boys, k kids), colour, hex, price, MRP, occasions, c = product on plain ground */
+const RAW=[
+[40,'Fuchsia brocade kurta','Kurtas','w','pink','#c2185b',1499,2799,'shaadi party',''],
+[60,'Red paisley saree','Sarees','w','red','#c62f2a',2199,3999,'shaadi party',''],
+[81,'Kids’ mustard kurta set','Kids ethnic','b','yellow','#cf9a35',749,1349,'shaadi party',''],
+[23,'Chambray overshirt','Shirts','m','blue','#4c7dae',949,1699,'casual travel',''],
+[44,'Crimson border kurta','Kurtas','w','red','#b0122f',1099,1999,'party office casual',''],
+[62,'Black lotus saree','Sarees','w','black','#1c181a',1999,3599,'shaadi party',''],
+[82,'Girls’ pink lehenga set','Kids ethnic','g','pink','#e58ba0',1199,2199,'shaadi party',''],
+[25,'Olive field jacket','Winterwear','m','green','#66703f',1799,3199,'casual travel winter',''],
+[71,'Men’s navy floral kurta','Kurtas','m','blue','#1f2f5c',1199,2199,'shaadi party',''],
+[33,'Ribbed coral tee','Tops and tees','w','pink','#dc7f76',499,849,'casual summer',''],
+[61,'Turquoise floral saree','Sarees','w','blue','#25b3b5',1899,3449,'shaadi party summer',''],
+[46,'Teal paisley-trim kurta','Kurtas','w','blue','#1d6381',899,1649,'office casual',''],
+[85,'Kids’ blue trainers','Kids shoes and bags','k','blue','#2f4390',699,1299,'casual','c'],
+[41,'Yellow lotus kurta','Kurtas','w','yellow','#d9c42a',849,1549,'party summer',''],
+[83,'Girls’ blue lehenga set','Kids ethnic','g','blue','#34658c',1299,2399,'shaadi party',''],
+[70,'Men’s cream kurta','Kurtas','m','beige','#e6d6a4',999,1849,'shaadi party summer',''],
+[63,'Cream and red saree','Sarees','w','beige','#e9ddb0',1749,3199,'shaadi party office',''],
+[49,'Ivory kurta, brocade cuffs','Kurtas','w','white','#ece6da',949,1749,'office',''],
+[43,'Black lotus kurta','Kurtas','w','black','#231f20',899,1649,'party',''],
+[80,'Kids’ sky blue kurta set','Kids ethnic','b','blue','#6cc3dd',699,1249,'shaadi party summer',''],
+[64,'Pink lotus saree','Sarees','w','pink','#e58ba0',1849,3349,'shaadi party',''],
+[48,'Blush embroidered kurta','Kurtas','w','pink','#eda9a4',1249,2299,'shaadi party',''],
+[84,'Girls’ coral and teal frock','Kids ethnic','g','pink','#ef8a78',649,1199,'party casual summer',''],
+[45,'Navy embroidered kurta','Kurtas','w','blue','#1f3564',1049,1899,'office',''],
+[42,'Pink lotus kurta','Kurtas','w','pink','#e8808f',899,1649,'party',''],
+[47,'Red festive kurta','Kurtas','w','red','#d3322f',899,1649,'party',''],
+[50,'Block-print palazzos','Bottoms','w','pink','#d9a59d',699,1249,'party office casual summer',''],
+[51,'Gold cigarette trousers','Bottoms','w','gold','#c9a050',749,1349,'shaadi party',''],
+[52,'Ikat long skirt','Bottoms','w','grey','#6d6d72',849,1549,'casual',''],
+[86,'Girls’ yellow flower shoes','Kids shoes and bags','g','yellow','#e3b81e',749,1399,'party casual','c'],
+[90,'Girls’ pink ballet shoes','Kids shoes and bags','g','pink','#efb9c4',699,1299,'shaadi party','c'],
+[87,'Kids’ school backpack','Kids shoes and bags','k','blue','#1f4a80',599,1099,'casual travel','c'],
+[88,'Bear hat and mittens','Kids shoes and bags','k','brown','#8d6040',349,649,'winter','c'],
+[89,'Girls’ pink sun hat','Kids shoes and bags','g','pink','#d0427e',299,549,'summer','c'],
+[36,'White tee dress','Dresses','w','white','#f2f2f4',899,1549,'party summer',''],
+[24,'Mint crew sweatshirt','Winterwear','m','green','#bfe3dc',799,1399,'casual winter',''],
+[30,'Indigo wrap blouse','Tops and tees','w','blue','#3d5f8f',899,1699,'office',''],
+[37,'Striped turtleneck','Winterwear','w','black','#33343c',849,1499,'office winter',''],
+[19,'Dusty rose lounge set','Winterwear','m','pink','#c9a29d',1299,2349,'casual travel winter',''],
+[8,'Navy leather tote','Bags','w','blue','#2d3a5e',1949,3499,'office travel','c'],
+[32,'Easy white shirt','Shirts','w','white','#f4f4f6',749,1349,'shaadi office',''],
+[34,'Mustard boxy tee','Tops and tees','w','yellow','#b06f16',449,799,'casual summer',''],
+[7,'Straw fedora','Accessories','w','beige','#d1bb95',649,1099,'shaadi travel summer','c'],
+[20,'Pale blue boatneck','Winterwear','m','blue','#bac8d9',899,1599,'casual',''],
+[26,'Long poplin shirt','Shirts','m','white','#f1f2f6',849,1499,'shaadi party office',''],
+[29,'Plaid wool scarf','Accessories','m','orange','#a8683f',549,1049,'travel winter',''],
+[27,'Slim charcoal trousers','Bottoms','m','grey','#34353c',999,1749,'office',''],
+[4,'Brass arch earrings','Jewellery','w','gold','#ab8c4c',499,899,'shaadi party','c'],
+[31,'Faded denim shirt','Shirts','w','blue','#93afc9',899,1649,'casual travel',''],
+[1,'Amber sunglasses','Accessories','u','orange','#c88b5a',699,1299,'casual travel summer','c'],
+[35,'White straight jeans','Bottoms','w','white','#eeeef1',949,1699,'casual summer',''],
+[28,'Sea-glass tee','Tops and tees','m','blue','#c3dce4',399,699,'casual summer',''],
+[0,'Slate canvas rucksack','Bags','u','grey','#3a4a53',1449,2599,'office casual travel','c'],
+[22,'Fine-stripe Oxford','Shirts','m','grey','#dcdde3',899,1549,'shaadi office',''],
+[2,'Tan leather belt','Accessories','m','brown','#8a452c',599,999,'office casual','c'],
+[21,'Cream pocket tee','Tops and tees','m','beige','#ece3d3',399,699,'casual summer',''],
+[3,'Fine bead necklace','Jewellery','w','gold','#b9a27a',499,899,'shaadi party','c'],
+[5,'Varsity crew socks','Accessories','u','white','#e6e6ea',199,299,'casual','c'],
+[100,'Pink ballet flats','Footwear','w','pink','#d08f88',699,1299,'party casual office','c'],
+[101,'Tan strappy sandals','Footwear','w','brown','#c98a55',649,1199,'casual summer travel','c'],
+[102,'Silver cross-strap sandals','Footwear','w','silver','#c5c7cc',799,1499,'shaadi party','c'],
+[103,'Gold block-heel sandals','Footwear','w','gold','#d2ad6d',849,1599,'shaadi party','c'],
+[104,'White and pink sneakers','Footwear','w','white','#efe6e4',999,1899,'casual travel','c'],
+[105,'Navy cut-work flats','Footwear','w','blue','#33507e',699,1299,'office casual','c'],
+[106,'Tan brogues','Footwear','m','brown','#b9752f',1399,2599,'shaadi office party','c'],
+[107,'Navy sneakers with red heel','Footwear','m','blue','#243850',999,1899,'casual travel','c'],
+[108,'Brown loafers','Footwear','m','brown','#54241e',899,1699,'casual shaadi party','c'],
+[109,'White sneakers','Footwear','m','white','#f3f3f1',949,1799,'casual travel','c'],
+[110,'Black running shoes','Footwear','m','black','#2b2728',849,1599,'casual travel','c'],
+[111,'Brown Derby shoes','Footwear','m','brown','#5a3c28',1299,2399,'office shaadi','c'],
+[112,'Brown chevron tote','Bags','w','brown','#9a5428',1199,2299,'office casual','c'],
+[113,'Red sling bag','Bags','w','red','#b01522',899,1699,'party casual shaadi','c'],
+[114,'Tan mini backpack','Bags','w','brown','#b7682f',1099,1999,'casual travel','c'],
+[115,'Pink quilted backpack','Bags','w','pink','#e9a9a6',1149,2099,'casual travel','c'],
+[116,'Peach sling bag','Bags','w','pink','#eebfae',849,1599,'casual party','c'],
+[117,'Black evening clutch','Bags','w','black','#2c2926',699,1299,'shaadi party','c'],
+[118,'Nude tote','Bags','w','beige','#ecd9c6',1099,2099,'office casual','c'],
+[119,'Black laptop backpack','Bags','u','black','#26272b',999,1899,'office travel','c'],
+[120,'Blue stone drop earrings','Jewellery','w','blue','#8fc3da',599,1099,'shaadi party','c'],
+[121,'Blue stone pendant necklace','Jewellery','w','blue','#1996c4',649,1199,'shaadi party office','c'],
+[122,'Green stone drop earrings','Jewellery','w','green','#9ac51b',599,1099,'shaadi party','c'],
+[123,'Brown dial watch','Watches','m','brown','#5f4537',1299,2499,'office casual','c'],
+[124,'White dial watch','Watches','m','black','#222222',1299,2499,'office shaadi','c'],
+[125,'Black dial watch, tan strap','Watches','m','brown','#a5774b',1349,2499,'casual office','c']];
+/* Reels: put the link of your own video in url. items are product ids. */
+const REELS=[
+{on:'ig',t:'Three kurtas for one sangeet',items:[40,42,43],url:''},
+{on:'yt',t:'Shaadi guest look under ₹3,000',items:[44,51,121],url:''},
+{on:'ig',t:'Sarees with contrast borders',items:[60,61,64],url:''},
+{on:'yt',t:'Men’s wedding look, head to toe',items:[71,106,124],url:''},
+{on:'ig',t:'Kids’ Diwali sets',items:[81,82,83],url:''},
+{on:'ig',t:'Foggy morning layers',items:[25,29,109],url:''}];
+/* ===================================================================== */
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),R=n=>'₹'+Math.round(n).toLocaleString('en-IN'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const EXTRA={41:1,42:2,43:2,44:2,45:1,46:1,47:1};
+const P=RAW.map(([id,name,cat,who,col,hex,price,mrp,use,c])=>{const n=id>=100?(id<120?1:0):EXTRA[id]||0,im=[id<100&&c?id+'c':''+id];for(let i=1;i<=n;i++)im.push(id+'-'+i);const kid=/[gbk]/.test(who);
+const one=/Sarees|Bags|Jewellery|Watches|Accessories/.test(cat)||[87,88,89].includes(id);
+return{id,name,cat,who,col,hex,price,mrp,use:use.split(' '),c:!!c,im,kid,one,off:Math.round(100-price/mrp*100),code:'MS'+id,ethnic:/Kurtas|Sarees|Kids ethnic/.test(cat)||[50,51,52].includes(id),
+sizes:cat==='Footwear'?(who==='m'?['UK 6','UK 7','UK 8','UK 9','UK 10']:['UK 3','UK 4','UK 5','UK 6','UK 7']):[85,86,90].includes(id)?['UK 7','UK 8','UK 9','UK 10','UK 11']:kid?['2-3Y','4-5Y','6-7Y','8-9Y','10-11Y']:cat==='Bottoms'?['28','30','32','34','36']:['S','M','L','XL','XXL']}});
+const by=id=>P.find(p=>p.id===+id),ids=(...a)=>p=>a.includes(p.id),W=p=>'wu'.includes(p.who),M=p=>'mu'.includes(p.who);
+const V={women:['Women',W],men:['Men',M],kids:['Kids',p=>p.kid],kurtas:['Kurtas',p=>p.cat==='Kurtas'],sarees:['Sarees',p=>p.cat==='Sarees'],western:['Everyday western wear',p=>/Tops|Shirts|Dresses|Bottoms/.test(p.cat)&&!p.ethnic],winter:['Winterwear',p=>p.cat==='Winterwear'||p.use.includes('winter')],footwear:['Footwear',p=>p.cat==='Footwear'||[85,86,90].includes(p.id)],bags:['Bags',p=>p.cat==='Bags'||p.id===87],jewellery:['Jewellery and watches',p=>/Jewellery|Watches/.test(p.cat)],
+shaadi:['Shaadi collection',p=>p.use.includes('shaadi')],office:['Office wear',p=>p.use.includes('office')],'under-499':['Under ₹499',p=>p.price<=499],'under-799':['Under ₹799',p=>p.price<=799],'under-999':['Under ₹999',p=>p.price<=999],'under-1499':['Under ₹1,499',p=>p.price<=1499],all:['All products',()=>true],
+lakhimpur:['Lakhimpur style',ids(44,25,71,29,46,60,81,37,109,88,51,108)],lucknow:['Lucknow style',ids(49,48,70,50,63,104,121,20,118,42)],banaras:['Banaras style',ids(40,60,62,61,51,103,83,117,124,64)],delhi:['Delhi style',ids(25,37,31,107,119,29,35,24,1,114)],mumbai:['Mumbai style',ids(36,28,34,1,101,30,21,101,35,113,33)]};
+const CITY={lakhimpur:['लखीमपुर','Printed kurtas for the shaadi season, and warm layers for foggy mornings and Dudhwa trips.','#ffd9c9'],lucknow:['लखनऊ','Soft pastels, ivory and fine embroidery. Quiet colours, dressed up with one necklace.','#dff0e6'],banaras:['बनारस','Brocade, gold work and deep borders for the big functions.','#ffe3a8'],delhi:['दिल्ली','Field jackets, denim and sneakers for market days and metro rides.','#dbe6fa'],mumbai:['मुंबई','Light tees, easy dresses and flat sandals for humid days.','#e9dcf7']};
+const NAV=[['women','Women',[['Ethnic wear',['kurtas','sarees','shaadi']],['Western wear',['western','winter','office']],['Footwear and bags',['footwear','bags']],['More',['jewellery','under-799']]]],['men','Men',[['Ethnic wear',['kurtas','shaadi']],['Western wear',['western','winter','office']],['Footwear and bags',['footwear','bags']],['More',['jewellery','under-999']]]],['kids','Kids',null],['lakhimpur','Cities',[['Uttar Pradesh',['lakhimpur','lucknow','banaras']],['Metro',['delhi','mumbai']],['Budget',['under-499','under-999']],['Occasion',['shaadi','office']]]],['live','Moon Live',null]];
+const KEY='moon-styling-v2',load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch{return{}}},old=load();
+let bag=(old.bag||[]).filter(b=>by(b.id)),wish=new Set((old.wish||[]).filter(by)),coupon=old.coupon||'',via=old.via||'';
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({bag,wish:[...wish],coupon,via,site:S.site}))}catch{}badge()};
+const S={q:'',f:{},sort:'pick',city:'lakhimpur',size:{},form:{pay:'cod'},pin:'',site:old.site||SHOP.site,sell:{id:40,fmt:'post',lang:'hinglish',head:'',cap:''},who:''};
+const snap=()=>window.claude?.hot?.snapshot(()=>S);
+const ico=(n,c='')=>`<svg class="ic ${c}" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+const SRC={ig:'Instagram',yt:'YouTube'};
+
+/* ---------- pieces ---------- */
+const pic=(p,i=0,x='')=>{const s=`img/${p.im[i]}.webp`;return `<img ${x} ${p.c||i&&p.id>=100?'class="c"':''} src="${SHOP.myPhotos&&!i?`my-photos/${p.code}.jpg" data-d="${s}`:s}" alt="${i?'':esc(p.name)}" loading="lazy">`};
+document.addEventListener('error',e=>{const d=e.target.dataset?.d;if(d){delete e.target.dataset.d;e.target.src=d}},true);
+const pr=p=>`<span class="pr">${R(p.price)} <s>${R(p.mrp)}</s> <em>${p.off}% off</em></span>`;
+const heart=p=>`<button class="hb ${wish.has(p.id)?'on':''}" id="h${p.id}" data-a="wish" data-v="${p.id}" aria-pressed="${wish.has(p.id)}" aria-label="Save ${esc(p.name)}">${ico('h','h')}</button>`;
+const card=p=>`<article class="card"><a href="#p-${p.id}"><span class="ph">${pic(p)}${p.im[1]?pic(p,1):''}</span><span class="i" style="display:block"><b>${esc(p.name)}</b><span class="d">${esc(p.cat)} · ${p.code}</span>${pr(p)}</span></a>${heart(p)}</article>`;
+const mini=p=>`<div class="mini"><a class="ph" href="#p-${p.id}" aria-hidden="true" tabindex="-1">${pic(p)}</a><a href="#p-${p.id}"><b>${esc(p.name)}</b>${R(p.price)} · ${p.code}</a><button class="btn" data-a="add" data-v="${p.id}" aria-label="Add ${esc(p.name)} to bag">Add</button></div>`;
+const reel=(r,i)=>`<a class="reel" href="#live-${i}">${pic(by(r.items[0]))}<span class="src">${ico(r.on)}${SRC[r.on]}</span><span class="pl">${ico('p')}</span><span class="cap"><b>${esc(r.t)}</b>${r.items.length} products from ${R(Math.min(...r.items.map(x=>by(x).price)))}</span></a>`;
+const badge=()=>{const n={b:bag.reduce((t,b)=>t+b.q,0),w:wish.size};document.querySelectorAll('[data-n]').forEach(e=>e.textContent=n[e.dataset.n]||'')};
+let tt;const toast=(t,l='')=>{$('#toast').innerHTML=`<span>${esc(t)}</span>${l}`;clearTimeout(tt);tt=setTimeout(()=>$('#toast').innerHTML='',4200)};
+const defSize=p=>p.one?(p.cat==='Sarees'?'5.5 m with blouse piece':'One size'):S.size[p.id]||'';
+const add=(id,s)=>{const p=by(id);s=s||defSize(p);if(!s){location.hash==='#p-'+id||(location.hash='p-'+id);toast('Choose a size first');return false}const f=bag.find(b=>b.id===p.id&&b.s===s);f?f.q=Math.min(9,f.q+1):bag.push({id:p.id,s,q:1});save();toast(`${p.name} is in your bag`,'<a href="#bag">View bag</a>');return true};
+const waLink=t=>`https://wa.me/${SHOP.whatsapp}?text=${encodeURIComponent(t)}`;
+/* the test page on claude.ai can't see its own address, so its links use this one */
+const TEST='https://claude.ai/artifact/7VQnvRswTSY2pwReLick8F';
+const base=()=>(S.site||(window.claude?.use?TEST:location.href.split('#')[0])).replace(/#.*$/,'');
+const link=(p,s)=>`${base()}#p-${p.id}${s?'-'+s:''}`;
+
+/* ---------- search ---------- */
+const TW={kurta:'kurta kurti kurtis kurtas kameez',saree:'saree sari sarees sadi',lehenga:'lehenga lehnga',dress:'dress frock',jacket:'jacket coat',shoes:'shoes shoe joote jute footwear sneakers sneaker sandal sandals chappal loafers flats brogues',bag:'bag bags purse tote clutch backpack',jewel:'jewellery jewelry earrings earring jhumka necklace pendant',watch:'watch ghadi watches',shirt:'shirt shirts',tee:'tee tshirt t-shirt tees top tops',jeans:'jeans trousers pant pants palazzo palazzos skirt',winter:'winter sweater sweatshirt jacket sardi thand warm woollen'};
+const UW={shaadi:'shaadi shadi wedding sangeet haldi mehendi baraat',party:'party birthday diwali eid holi festive festival navratri puja',office:'office work interview job',casual:'casual college daily weekend',travel:'travel trip safari dudhwa',summer:'summer garmi',winter:'winter sardi thand cold fog'};
+const CW={red:'red laal lal maroon',blue:'blue neela navy',white:'white safed',green:'green hara',pink:'pink gulabi peach coral',black:'black kala kaala',yellow:'yellow peela mustard',brown:'brown bhura tan',beige:'beige cream',gold:'gold golden',grey:'grey gray',silver:'silver',orange:'orange'};
+const GW={w:'women woman ladies wife didi mummy girl’s her behen',m:'men man mens gents husband papa bhai his',k:'kids kid baby bachche bachcha children son daughter beta beti girls boys school'};
+const read=t=>{const l=t.toLowerCase().replace(/(\d),(?=\d)/g,'$1').replace(/['’]/g,''),w=l.match(/[a-z-]+/g)||[],h=m=>Object.keys(m).filter(k=>m[k].split(' ').some(x=>w.includes(x)));const mx=l.match(/(?:under|below|max|within|budget|upto|up to)\D{0,8}(\d+)/)||l.match(/(?:₹|rs\.?)\s*(\d+)/)||l.match(/(\d+)\s*(?:tak|se kam|ke andar)/);
+return{w,t:h(TW),u:h(UW),c:h(CW),g:h(GW),max:mx?+mx[1]:0}};
+const hay=p=>(p.name+' '+p.cat+' '+(p.cat==='Bottoms'?'jeans':'')).toLowerCase().replace(/[’']/g,'');
+const isT=(p,t)=>t==='shoes'?p.cat==='Footwear'||[85,86,90].includes(p.id):t==='bag'?p.cat==='Bags'||p.id===87:t==='jewel'?p.cat==='Jewellery':t==='watch'?p.cat==='Watches':t==='winter'?p.cat==='Winterwear'||p.use.includes('winter'):t==='tee'?p.cat==='Tops and tees':t==='jeans'?p.cat==='Bottoms':t==='shirt'?p.cat==='Shirts':t==='dress'?/dress|frock/.test(hay(p)):hay(p).includes(t);
+const inG=(p,g)=>!g.length||g.some(x=>x==='k'?p.kid:x==='w'?W(p):M(p));
+const find=q=>{const m=q.trim().match(/^ms\s*-?\s*(\d+)$/i);if(m)return P.filter(p=>p.id===+m[1]);const r=read(q);if(!(r.t.length||r.u.length||r.c.length||r.g.length||r.max)){const k=r.w.filter(x=>x.length>2);return k.length?P.filter(p=>k.every(x=>hay(p).includes(x))):[]}
+return P.filter(p=>(!r.t.length||r.t.some(t=>isT(p,t)))&&(!r.u.length||r.t.includes('winter')||r.u.some(u=>p.use.includes(u)))&&(!r.c.length||r.c.includes(p.col))&&inG(p,r.g)&&(!r.max||p.price<=r.max))};
+
+/* ---------- home ---------- */
+const HERO=[['kurtas','Kurtas that<br>carry the function','Brocade, lotus prints and festive reds for every size of shaadi.','See kurtas','#ffd3e0','#ffe9f0','#ffc0d3',[['40c','100%','56%']]],
+['sarees','<span lang="hi">साड़ी,</span> with a<br>border to match','Five printed sarees, each 5.5 metres with a blouse piece.','See sarees','#d6eee9','#ecf8f5','#c2e3dc',[['61c','86%','32%'],['60c','74%','74%']]],
+['men','Men’s layers for<br>foggy mornings','Field jackets, denim and sneakers for the Lakhimpur winter.','Shop men','#ffe0b0','#fff0d6','#ffd391',[['25c','96%','64%'],['23c','88%','28%']]],
+['kids','Small sizes,<br>big functions','Kurta sets, lehengas and shoes for ages 2 to 11.','Shop kids','#dcd8fb','#efedff','#cbc5f7',[['81c','80%','28%'],['83c','78%','74%']]]];
+const CC=['#ffe3ec','#fff0cf','#dff0ea','#e6e3fb','#ffe2d6','#dfeafb'];
+const home=()=>`<div class="w"><div class="cir">${[['women',40],['men',25],['kids',82],['sarees',61],['footwear',107],['bags',113],['jewellery',122],['winter',37]].map(([v,i],k)=>`<a href="#${v}"><i style="--c:${CC[k%6]}">${pic(by(i))}</i>${V[v][0].split(' and')[0]}</a>`).join('')}</div></div>
+<section class="hero" aria-label="Collections"><div class="sl" id="sl" tabindex="0">${HERO.map((h,i)=>`<a href="#${h[0]}" style="--c:${h[4]};--m:${h[5]};--m2:${h[6]}"><div class="w"><div class="p">${h[7].map(m=>`<img src="img/${m[0]}.webp" alt="" style="--h:${m[1]};--x:${m[2]}">`).join('')}</div><div class="t"><h${i?2:1}>${h[1]}</h${i?2:1}><p>${h[2]}</p><span class="btn">${h[3]}</span></div></div></a>`).join('')}</div><div class="ctl"><button class="ps" id="ps" data-a="pause" aria-label="Pause slides">${ico('ps')}</button>${HERO.map((h,i)=>`<button data-a="slide" data-v="${i}" aria-label="Slide ${i+1}"><i></i></button>`).join('')}</div></section>
+<div class="offers">${Object.entries(SHOP.coupons).map(([k,c])=>`<div><b>${k}</b> ${c.t}</div>`).join('')}<div><b>Free delivery</b> on orders of ${R(SHOP.freeAbove)} or more</div></div>
+<section class="sec"><div class="w"><div class="hd"><h2>Shop straight from our reels</h2><a href="#live">Open Moon Live</a></div><div class="row">${REELS.map(reel).join('')}</div>
+<div class="code"><div><h2>Seen a code in a video?</h2><p>Every product has one. Type it here and go straight to that piece.</p></div><form id="cf"><input type="text" id="cc" aria-label="Product code" placeholder="MS40" autocapitalize="characters" autocomplete="off"><button class="btn">Find it</button></form></div></div></section>
+<section class="sec" style="padding-top:0"><div class="w"><div class="hd"><h2>Lakhimpur style, and other cities’ too</h2></div><div id="city"></div></div></section>
+<section class="sec" style="background:#fff5f8"><div class="w"><div class="hd"><h2>Shop by category</h2><a href="#all">See all ${P.length}</a></div><div class="cats">${[['kurtas','Kurtas',44],['sarees','Sarees',62],['shaadi','Shaadi',48],['kids','Kids',80],['footwear','Shoes',106],['bags','Bags',115],['western','Everyday',34],['winter','Winter',24],['jewellery','Jewellery',121],['office','Office',46],['kurtas','Men’s kurtas',71],['jewellery','Watches',125]].map(([v,n,i],k)=>{const o=Math.max(...P.filter(V[v][1]).map(p=>p.off));return `<a href="#${v}" ${i===71?'data-who="m"':''} style="--c:${CC[(k*5)%6]}"><span class="ph">${pic(by(i))}</span><b>${n}</b><span class="u">Up to ${o}% off</span></a>`}).join('')}</div></div></section>
+<section class="sec"><div class="w"><div class="hd"><h2>Pick a budget</h2></div><div class="bud">${[499,799,999,1499].map((n,i)=>`<a href="#under-${n}" style="--c:${['#ffd3e0','#ffe0b0','#d6eee9','#dcd8fb'][i]}">Under<b>${R(n)}</b><span class="soft" style="color:inherit">${P.filter(p=>p.price<=n).length} pieces</span></a>`).join('')}</div></div></section>
+<section class="sec" style="padding-top:0"><div class="w"><div class="hd"><h2>Ready for the shaadi season</h2><a href="#shaadi">See all</a></div><div class="g">${[48,64,71,103,83,43,117,51].map(i=>card(by(i))).join('')}</div></div></section>
+<section class="soc" style="--c:#ffd3e0"><div><h2>On Instagram</h2><p>New pieces go up as reels first. Comment the product code and we’ll reply with the size and link.</p>${soc('instagram','ig')}</div><div><h2>On YouTube</h2><p>Longer try-ons and full shaadi looks. Codes are listed in every description.</p>${soc('youtube','yt')}</div></section>`;
+const soc=(k,i)=>SHOP[k]?`<a class="btn" href="${esc(SHOP[k])}" target="_blank" rel="noopener">${ico(i)}Follow on ${SRC[i]}</a>`:`<a class="btn" href="#live">${ico(i)}Watch in Moon Live</a>`;
+const city=()=>{const k=S.city,c=CITY[k];$('#city').innerHTML=`<div class="city">${Object.keys(CITY).map(x=>`<button class="chip" id="c-${x}" data-a="city" data-v="${x}" aria-pressed="${x===k}">${V[x][0].split(' ')[0]}</button>`).join('')}</div><div class="cityb"><div style="--c:${c[2]}"><div><p class="hi" lang="hi">${c[0]}</p><p style="margin-top:8px">${c[1]}</p></div><a class="btn" href="#${k}">Shop ${V[k][0]}</a></div><div class="g">${P.filter(V[k][1]).sort((a,b)=>V[k][2]?0:b.ethnic-a.ethnic).slice(0,4).map(card).join('')}</div></div>`};
+let auto=!calm,timer;const cur=()=>{const s=$('#sl');return s?Math.round(s.scrollLeft/s.clientWidth):0},go=i=>{const s=$('#sl');s&&s.scrollTo({left:((i+HERO.length)%HERO.length)*s.clientWidth,behavior:calm?'auto':'smooth'})};
+const dots=()=>{const c=cur();document.querySelectorAll('[data-a=slide]').forEach((b,i)=>b.setAttribute('aria-current',i===c));const b=$('#ps');if(b&&b.dataset.s!==String(auto)){b.dataset.s=auto;b.innerHTML=ico(auto?'ps':'p');b.setAttribute('aria-label',auto?'Pause slides':'Play slides')}};
+const run=()=>{clearInterval(timer);if($('#sl')){timer=setInterval(()=>auto&&!document.hidden&&go(cur()+1),5200);$('#sl').addEventListener('scroll',dots,{passive:true});$('#sl').onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();auto=false;go(cur()+d)}};$('#sl').onpointerdown=()=>{auto=false;dots()};dots()}};
+
+/* ---------- list ---------- */
+let base0=[],title='';
+const F=()=>({cat:[],col:[],use:[],who:[],max:0,off:0,...S.f});
+const hit=(p,f,skip)=>(skip==='cat'||!f.cat.length||f.cat.includes(p.cat))&&(skip==='col'||!f.col.length||f.col.includes(p.col))&&(skip==='use'||!f.use.length||f.use.some(u=>p.use.includes(u)))&&(skip==='who'||!f.who.length||f.who.some(w=>w==='k'?p.kid:w==='w'?W(p):M(p)))&&(!f.max||p.price<=f.max)&&(!f.off||p.off>=f.off);
+const list=()=>{const f=F(),top=Math.max(500,...base0.map(p=>p.price)),r=base0.filter(p=>hit(p,f));if(S.sort==='low')r.sort((a,b)=>a.price-b.price);if(S.sort==='high')r.sort((a,b)=>b.price-a.price);if(S.sort==='off')r.sort((a,b)=>b.off-a.off);
+const box=(k,t,vals,lab=x=>x[0].toUpperCase()+x.slice(1),sw)=>vals.length<2?'':`<fieldset><legend>${t}</legend>${vals.map(v=>{const n=base0.filter(p=>hit(p,f,k)&&(k==='cat'?p.cat===v:k==='col'?p.col===v:k==='use'?p.use.includes(v):v==='k'?p.kid:v==='w'?W(p):M(p))).length;return `<label><input type="checkbox" id="f-${k}-${v.replace(/\W/g,'')}" data-f="${k}" value="${v}" ${f[k].includes(v)?'checked':''}>${sw?`<i class="sw" style="background:${{red:'#c62f2a',blue:'#2f5fa8',white:'#fff',green:'#5d8a4a',pink:'#ef8fa9',grey:'#8b8b93',black:'#1c1a1f',yellow:'#e2b524',beige:'#e6d6b4',gold:'#c9a050',brown:'#8a4a2a',silver:'#cfd1d6',orange:'#d98a4a'}[v]}"></i>`:''}${lab(v)}<span>${n}</span></label>`}).join('')}</fieldset>`,u=k=>[...new Set(base0.flatMap(p=>p[k]))];
+const ap=[...['cat','col','use','who'].flatMap(k=>f[k].map(v=>[k,v])),...(f.max?[['max','Up to '+R(f.max)]]:[]),...(f.off?[['off',f.off+'% or more off']]:[])],N={w:'Women',m:'Men',k:'Kids'};
+$('#ls').innerHTML=`<aside class="fl ${S.open?'show':''}" id="fl"><h3>Filters</h3>${box('who','For',['w','m','k'].filter(w=>base0.some(p=>w==='k'?p.kid:w==='w'?W(p)&&p.who==='w':M(p)&&p.who==='m')),x=>N[x])}${box('cat','Category',u('cat'))}<fieldset><legend>Price</legend><label for="f-max" style="min-height:28px">Up to ${R(f.max||top)}</label><input type="range" id="f-max" min="199" max="${Math.ceil(top/100)*100}" step="100" value="${f.max||Math.ceil(top/100)*100}"></fieldset>${box('col','Colour',u('col'),undefined,1)}${box('use','Occasion',u('use'))}<fieldset><legend>Discount</legend>${[0,40,45].map(o=>`<label><input type="radio" name="off" id="f-off-${o}" data-f="off" value="${o}" ${f.off===o?'checked':''}>${o?o+'% or more':'Any'}</label>`).join('')}</fieldset><button class="btn fc" data-a="filters">Show ${r.length} pieces</button></aside>
+<div><div class="bar"><div class="ap">${ap.map(([k,v])=>`<button data-a="unf" data-k="${k}" data-v="${v}">${k==='who'?N[v]:v} ×</button>`).join('')}${ap.length?'<button data-a="clear">Clear all</button>':`<span class="soft">${r.length} pieces</span>`}</div><div style="display:flex;gap:8px"><button class="btn alt fb" data-a="filters">Filters</button><select id="sort" aria-label="Sort by">${[['pick','Our picks'],['low','Price: low to high'],['high','Price: high to low'],['off','Biggest discount']].map(([v,t])=>`<option value="${v}" ${S.sort===v?'selected':''}>${t}</option>`).join('')}</select></div></div>
+${r.length?`<div class="g">${r.map(card).join('')}</div>`:`<div class="no"><h2>Nothing matches yet</h2><p>${ap.length?'Remove a filter to see more.':'Try “kurta”, “red saree” or a code like MS40.'}</p>${ap.length?'<button class="btn" data-a="clear">Clear filters</button>':'<a class="btn" href="#all">See all products</a>'}</div>`}</div>`;snap()};
+const lsPage=(t,items)=>{title=t;base0=items;$('#app').innerHTML=`<div class="w"><p class="crumb"><a href="#home">Home</a> / ${esc(t)}</p><h1 style="margin-bottom:18px">${esc(t)}</h1><div class="ls" id="ls"></div></div>`;list()};
+
+/* ---------- product ---------- */
+const eta=pin=>{if(!/^[1-9]\d{5}$/.test(pin))return null;const d=pin==='262701'?1:/^26(1|2)/.test(pin)?2:/^2[0-8]/.test(pin)?4:6,t=new Date();t.setDate(t.getDate()+d);return `${t.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long'})}`};
+const pinOut=()=>{const e=eta(S.pin);return !S.pin?'<span class="soft">Enter your pincode for a delivery estimate.</span>':e?`<span class="good">Estimated delivery by ${e}</span>${/^26(1|2)/.test(S.pin)?'<br>Cash on delivery available':''}`:'<span style="color:var(--off)">Enter a 6-digit pincode.</span>'};
+const goes=p=>{const pick=(f,n)=>P.filter(x=>x.id!==p.id&&f(x)).sort((a,b)=>b.use.filter(u=>p.use.includes(u)).length-a.use.filter(u=>p.use.includes(u)).length||a.id%7-b.id%7).slice(0,n);
+if(p.kid)return pick(x=>x.kid&&x.cat!==p.cat&&(p.who==='k'||x.who==='k'||x.who===p.who),3);const m=x=>p.who==='u'||x.who===p.who;const s=pick(x=>m(x)&&x.cat==='Footwear'&&x.cat!==p.cat,1),b=p.cat==='Sarees'?[]:pick(x=>m(x)&&x.cat==='Bottoms'&&x.cat!==p.cat&&(p.who==='m'||x.ethnic===(p.ethnic||p.cat!=='Dresses'&&p.ethnic)),1),j=pick(x=>m(x)&&/Jewellery|Watches/.test(x.cat)&&x.cat!==p.cat,1),k=pick(x=>m(x)&&/Kurtas|Shirts/.test(x.cat)&&!/Kurtas|Shirts|Sarees|Tops|Dresses|Winter/.test(p.cat),1),g=pick(x=>x.cat==='Bags'&&x.cat!==p.cat&&(p.who!=='m'||x.who==='u'),1);return[...k,...b,...s,...j,...g].slice(0,3)};
+const prod=p=>{const s=S.size[p.id],rs=REELS.map((r,i)=>[r,i]).filter(([r])=>r.items.includes(p.id)),sim=P.filter(x=>x.id!==p.id&&x.cat===p.cat).slice(0,4),lk=goes(p),v=Object.keys(V).find(k=>V[k][1](p)&&!/^(women|men|under|all|shaadi|office)/.test(k)&&!(k in CITY))||'all';
+$('#app').innerHTML=`<div class="w"><p class="crumb"><a href="#home">Home</a> / <a href="#${v}">${V[v][0]}</a> / ${esc(p.name)}</p><div class="pd"><div class="gal">${p.im.map((_,i)=>`<figure class="ph">${pic(p,i)}</figure>`).join('')}</div>
+<div class="inf"><h1 style="font-size:30px">${esc(p.name)}</h1><p class="soft">${p.cat} · Code <b style="color:var(--ink)">${p.code}</b></p><p class="big">${pr(p)}</p><p class="good">Inclusive of all taxes</p>
+<div class="blk" style="padding-bottom:0"><h3>${p.one?'Size':'Select a size'}</h3>${p.one?`<p style="margin:6px 0 18px">${defSize(p)}</p>`:`<div class="sz">${p.sizes.map(z=>`<button id="z-${z.replace(/\W/g,'')}" data-a="size" data-v="${z}" data-k="${p.id}" aria-pressed="${z===s}">${z}</button>`).join('')}</div>`}
+<div class="two"><button class="btn" id="addb" data-a="add" data-v="${p.id}">${ico('b')}Add to bag</button><button class="btn alt ${wish.has(p.id)?'on':''}" id="wb" data-a="wish" data-v="${p.id}">${ico('h','h')}${wish.has(p.id)?'Saved':'Wishlist'}</button></div><a class="btn wa full" id="ow" target="_blank" rel="noopener" href="${esc(waLink(`Hello ${SHOP.name}, is ${p.name} (${p.code}) available${s?` in ${s}`:''}? Price shown: ${R(p.price)}${via?`\nI found it on ${SRC[via]}.`:''}`))}">Ask about this on WhatsApp</a></div>
+<div class="blk"><h3>Delivery</h3><form class="pin" id="pf"><input type="text" inputmode="numeric" maxlength="6" id="pin" aria-label="Pincode" placeholder="262701" value="${esc(S.pin)}"><button class="btn alt">Check</button></form><p id="po" aria-live="polite">${pinOut()}</p></div>
+<div class="blk"><h3 style="margin-bottom:8px">Offers</h3>${Object.entries(SHOP.coupons).map(([k,c])=>`<p><b>${k}</b> ${c.t}</p>`).join('')}</div>
+<div class="blk"><h3 style="margin-bottom:8px">Details</h3><dl class="sp"><dt>Colour</dt><dd>${p.col[0].toUpperCase()+p.col.slice(1)}</dd><dt>Good for</dt><dd>${p.use.join(', ')}</dd><dt>For</dt><dd>${{w:'Women',m:'Men',u:'Everyone',g:'Girls',b:'Boys',k:'Girls and boys'}[p.who]}</dd></dl>
+${!p.one&&!p.kid&&p.cat!=='Footwear'&&p.cat!=='Bottoms'?`<details><summary>Size chart, in inches</summary><table><tr><th>Size<th>Chest<th>Waist</tr>${[['S',36,30],['M',38,32],['L',40,34],['XL',42,36],['XXL',44,38]].map(r=>`<tr>${r.map(c=>`<td>${c}`).join('')}</tr>`).join('')}</table></details>`:''}${p.id>=60&&p.id<85?'<p class="soft" style="margin-top:10px">Demo image, rendered from a photo of real fabric.</p>':''}<button class="lnk" data-a="copy" data-v="${esc(link(p))}">Copy product link</button></div></div></div>
+${rs.length?`<section class="sec" style="padding-top:0"><div class="hd"><h2>See it in a reel</h2></div><div class="row" style="grid-auto-columns:220px">${rs.map(([r,i])=>reel(r,i)).join('')}</div></section>`:''}
+${lk.length?`<section class="sec" style="padding-top:0"><div class="hd"><h2>Complete the look</h2></div><div class="g">${lk.map(card).join('')}</div></section>`:''}${sim.length?`<section class="sec" style="padding-top:0"><div class="hd"><h2>Similar products</h2></div><div class="g">${sim.map(card).join('')}</div></section>`:''}</div>`};
+
+/* ---------- bag ---------- */
+const total=()=>{const L=bag.map(b=>({...b,p:by(b.id)})),mrp=L.reduce((t,b)=>t+b.p.mrp*b.q,0),sub=L.reduce((t,b)=>t+b.p.price*b.q,0),c=SHOP.coupons[coupon],cut=c&&sub>=c.min?c.rs||Math.round(sub*c.pc/100):0,del=sub>=SHOP.freeAbove?0:SHOP.delivery;return{L,mrp,sub,c,cut,del,pay:sub-cut+del}};
+const order=()=>{const t=total(),f=S.form;return `Hello ${SHOP.name}, I’d like to order:\n${t.L.map(b=>`${b.q} x ${b.p.name} (${b.p.code}), ${b.s}, ${R(b.p.price*b.q)}`).join('\n')}\n${t.cut?`Coupon ${coupon}: -${R(t.cut)}\n`:''}Delivery: ${t.del?R(t.del):'free'}\nTotal: ${R(t.pay)}\nPayment: ${f.pay==='upi'?'UPI':'Cash on delivery'}\n\nName: ${f.name||''}\nPhone: ${f.phone||''}\nAddress: ${f.addr||''}\nPincode: ${f.pin||''}${via?`\nFound you on: ${SRC[via]}`:''}`};
+const setOrder=()=>{const a=$('#wa');if(a)a.href=waLink(order())};
+const bagPage=()=>{const t=total(),f=S.form;if(!t.L.length){$('#app').innerHTML=`<div class="w no" style="min-height:50vh;align-content:center"><h1>Your bag is empty</h1><p>Save pieces here, then send the order on WhatsApp.</p><a class="btn" href="#all">Start shopping</a></div>`;return}
+const left=SHOP.freeAbove-t.sub;
+$('#app').innerHTML=`<div class="w"><p class="crumb"><a href="#home">Home</a> / Bag</p><h1>Your bag</h1><div class="bg"><div>${left>0?`<p style="background:#fff0cf;padding:12px 16px;border-radius:8px;margin-bottom:12px">Add ${R(left)} more for free delivery.</p>`:''}${t.L.map((b,i)=>`<div class="it"><a class="ph" href="#p-${b.id}">${pic(b.p)}</a><div><b>${esc(b.p.name)}</b><br>${b.p.code}<br>${pr(b.p)}<div class="q">${b.p.one?`<span class="soft">${b.s}</span>`:`<select id="bs${i}" data-b="s" data-i="${i}" aria-label="Size">${b.p.sizes.map(z=>`<option ${z===b.s?'selected':''}>${z}</option>`).join('')}</select>`}<select id="bq${i}" data-b="q" data-i="${i}" aria-label="Quantity">${[1,2,3,4,5,6,7,8,9].map(n=>`<option value="${n}" ${n===b.q?'selected':''}>Qty ${n}</option>`).join('')}</select></div><button class="lnk" data-a="tow" data-v="${i}">Move to wishlist</button></div><button class="x" data-a="rem" data-v="${i}" aria-label="Remove ${esc(b.p.name)}">${ico('x')}</button></div>`).join('')}</div>
+<div class="sum"><h3>Coupon</h3><form id="kf" style="grid-template-columns:1fr auto"><input type="text" id="ck" aria-label="Coupon code" placeholder="MOON10" value="${esc(coupon)}"><button class="btn alt">Apply</button></form><p id="ke" style="display:block">${coupon?t.cut?`<span class="good">${coupon} saves you ${R(t.cut)}</span>`:`${t.c?`${coupon} needs ${R(t.c.min)} or more in your bag.`:'That code isn’t valid.'}`:Object.entries(SHOP.coupons).map(([k,c])=>`<span style="display:block"><b>${k}</b> ${c.t}</span>`).join('')}</p>
+<h3 style="margin-top:18px">Price details</h3><p><span>Total MRP</span><span>${R(t.mrp)}</span></p><p><span>Discount on MRP</span><span class="good">-${R(t.mrp-t.sub)}</span></p>${t.cut?`<p><span>Coupon</span><span class="good">-${R(t.cut)}</span></p>`:''}<p><span>Delivery</span><span>${t.del?R(t.del):'<span class="good">Free</span>'}</span></p><p class="tt"><span>To pay</span><span>${R(t.pay)}</span></p>
+<h3 style="margin-top:22px">Where should it go?</h3><div class="ff">${[['name','Name','text','name'],['phone','Mobile number','tel','tel'],['addr','House, street and area','text','street-address'],['pin','Pincode','text','postal-code']].map(([k,l,ty,ac])=>`<label class="f" for="o-${k}">${l}<input type="${ty}" id="o-${k}" data-o="${k}" autocomplete="${ac}" ${k==='pin'?'inputmode="numeric" maxlength="6"':''} value="${esc(f[k]||'')}"></label>`).join('')}</div>
+<label class="r"><input type="radio" name="pay" id="o-cod" data-o="pay" value="cod" ${f.pay!=='upi'?'checked':''}>Cash on delivery</label><label class="r"><input type="radio" name="pay" id="o-upi" data-o="pay" value="upi" ${f.pay==='upi'?'checked':''}>UPI, we’ll send the QR on WhatsApp</label>
+<a class="btn wa full" id="wa" target="_blank" rel="noopener" style="margin-top:10px">Send order on WhatsApp</a><p class="soft" style="display:block;margin-top:6px">WhatsApp opens with your order written out. Nothing is ordered until you press send there.</p></div></div></div>`;setOrder()};
+
+/* ---------- live, bio, seller ---------- */
+const live=n=>{$('#app').innerHTML=`<div class="feed" id="feed" tabindex="0" aria-label="Moon Live reels">${REELS.map((r,i)=>`<section class="fr" id="r${i}"><div class="reel">${r.items.map(x=>pic(by(x),0)).join('')}<span class="src">${ico(r.on)}${SRC[r.on]}</span><div class="cap"><b>${esc(r.t)}</b>${r.items.map(x=>by(x).code).join(', ')}</div></div><div class="tag"><h2>${esc(r.t)}</h2><p>Sample reel made from product photos.</p>${r.items.map(x=>mini(by(x))).join('')}${/^https:\/\//.test(r.url)?`<a class="btn" target="_blank" rel="noopener" href="${esc(r.url)}">Watch on ${SRC[r.on]}</a>`:''}</div></section>`).join('')}</div>`;
+const io=new IntersectionObserver(es=>es.forEach(e=>e.target.querySelector('.reel').classList.toggle('play',e.isIntersecting)),{root:$('#feed'),threshold:.6});document.querySelectorAll('.fr').forEach(e=>io.observe(e));if(n)$('#feed').scrollTop=$('#r'+n)?.offsetTop-$('#feed').offsetTop||0};
+const bio=()=>{$('#app').innerHTML=`<div style="background:#ffe9f0"><div class="bio"><span class="logo"><svg viewBox="0 0 40 40"><use href="#mo"/></svg>${SHOP.name}</span><p>Kurtas, sarees and kidswear from ${SHOP.city}</p><a class="btn full" href="#live">Watch and shop the reels</a><a class="btn alt full" href="#shaadi">Shaadi collection</a><a class="btn alt full" href="#under-799">Everything under ₹799</a><a class="btn wa full" target="_blank" rel="noopener" href="${esc(waLink(`Hello ${SHOP.name}, I have a question about`))}">Chat on WhatsApp</a><h2 style="margin-top:16px">As seen in our reels</h2><div class="g3">${[...new Set(REELS.flatMap(r=>r.items))].slice(0,12).map(i=>by(i)).map(p=>`<a class="ph" href="#p-${p.id}">${pic(p)}<b>${p.code}</b></a>`).join('')}</div></div></div>`};
+const FMT={post:['Instagram post',1080,1350,'ig'],story:['Story or reel cover',1080,1920,'ig'],thumb:['YouTube thumbnail',1280,720,'yt']};
+const headFor=p=>({hinglish:p.use.includes('shaadi')?'Shaadi ready look':'Roz pehno, stylish raho',english:p.use.includes('shaadi')?'Made for the big function':'An easy everyday pick',hindi:p.use.includes('shaadi')?'शादी के लिए तैयार':'रोज़ पहनें, सबसे अलग दिखें'})[S.sell.lang];
+const capFor=p=>{const l=S.sell.lang,yt=FMT[S.sell.fmt][3]==='yt',z=p.one?defSize(p):`${p.sizes[0]} to ${p.sizes.at(-1)}`,u=link(p,yt?'yt':'ig');
+const body={hinglish:`${p.name}, sirf ${R(p.price)} mein! MRP ${R(p.mrp)}.\nSize: ${z}\n\nOrder karne ke liye code ${p.code} comment karo ya WhatsApp karo.\nLakhimpur Kheri se delivery.`,english:`${p.name}, now ${R(p.price)} (MRP ${R(p.mrp)}).\nSizes: ${z}\n\nComment ${p.code} or message us on WhatsApp to order.\nDelivered from Lakhimpur Kheri.`,hindi:`${p.name}, सिर्फ़ ${R(p.price)} में! MRP ${R(p.mrp)}।\nसाइज़: ${z}\n\nऑर्डर के लिए कोड ${p.code} कमेंट करें या WhatsApp करें।\nलखीमपुर खीरी से डिलीवरी।`}[l];
+const tg=['#MoonStyling','#LakhimpurKheri','#'+p.cat.split(' ')[0],p.use.includes('shaadi')?'#ShaadiLook':'#EverydayStyle','#'+(yt?'Shorts':'ReelsIndia'),'#UPFashion'].join(' ');return `${body}\n\n${yt?'Buy here: '+u:'Link in bio: '+base()+'#links-ig'}\n\n${tg}`};
+const im=src=>new Promise((y,n)=>{const i=new Image();i.onload=()=>y(i);i.onerror=n;i.src=src});
+let dt=0;const draw=async()=>{const me=++dt,p=by(S.sell.id),[,w,h]=FMT[S.sell.fmt],cv=$('#cv');if(!cv)return;const wide=w>h;let a;try{a=await im(SHOP.myPhotos?`my-photos/${p.code}.jpg`:`img/${p.im[0]}.webp`)}catch{a=await im(`img/${p.im[0]}.webp`).catch(()=>null)}await document.fonts.load('700 60px Mukta','अA').catch(()=>{});if(me!==dt||!a)return;
+cv.width=w;cv.height=h;const x=cv.getContext('2d'),f=(s,b=700)=>x.font=`${b} ${s}px Mukta,sans-serif`,bg={red:'#ffd9c9',pink:'#ffd3e0',blue:'#d9e6fb',yellow:'#ffeab8',green:'#dff0e6',black:'#e6e3fb'}[p.col]||'#ffe3d2';x.fillStyle=bg;x.fillRect(0,0,w,h);
+const bx=wide?[w*.5,0,w*.5,h]:[0,0,w,h*.7],[X,Y,Wd,H]=bx;x.fillStyle='#fff';x.fillRect(...bx);x.save();x.beginPath();x.rect(...bx);x.clip();const k=p.c?Math.min(Wd*.8/a.width,H*.8/a.height):Math.max(Wd/a.width,H/a.height),iw=a.width*k,ih=a.height*k;x.drawImage(a,X+(Wd-iw)/2,p.c?Y+(H-ih)/2:Y+(H-ih)*.15,iw,ih);x.restore();
+const L=wide?56:64,mw=(wide?w*.5:w)-L*2;let y=wide?150:h*.7+(h>1500?120:92);const hs=wide?82:78;f(hs);x.fillStyle='#211a2b';x.textBaseline='alphabetic';const words=(S.sell.head||headFor(p)).split(/\s+/),ls=[''];for(const q of words){const n=(ls.at(-1)+' '+q).trim();x.measureText(n).width>mw&&ls.at(-1)?ls.push(q):ls[ls.length-1]=n}
+const mx=wide?4:2;ls.slice(0,mx).forEach((l,i)=>x.fillText(l,L,y+i*hs*1.08,mw));y+=Math.min(mx,ls.length)*hs*1.08+(wide?20:0);
+f(wide?92:88);x.fillStyle='#c9105f';x.fillText(R(p.price),L,y+18);const pw=x.measureText(R(p.price)).width;f(42,500);x.fillStyle='#625a6d';x.fillText(R(p.mrp),L+pw+24,y+14);const ow=x.measureText(R(p.mrp)).width;x.fillRect(L+pw+24,y,ow,4);
+f(38,600);const by_=wide?h-70:h-(h>1500?150:52);x.fillStyle='#211a2b';x.fillText(SHOP.name,L,by_);const ct='Code '+p.code;f(40);const cw=x.measureText(ct).width+48,cx=wide?w*.5-cw-L:w-cw-L;x.fillStyle='#3b1240';x.beginPath();x.roundRect(cx,by_-48,cw,68,34);x.fill();x.fillStyle='#fff';x.fillText(ct,cx+24,by_)};
+const reply=p=>`Hi! ${p.name} (${p.code}) is ${R(p.price)}. ${p.one?'':`Sizes ${p.sizes[0]} to ${p.sizes.at(-1)}. `}Order here: ${link(p,FMT[S.sell.fmt][3])}`;
+let dl=null;const inC=!!window.claude?.use;
+const sell=()=>{const s=S.sell,p=by(s.id);$('#app').innerHTML=`<div class="w"><p class="crumb"><a href="#home">Home</a> / Seller tools</p><h1>Make a post for any product</h1><p class="soft" style="margin:6px 0 22px;max-width:70ch">Pick a product and a format. You get the picture, a caption with the product code, and a link that tells you which app the buyer came from.</p><div class="sell"><div><canvas id="cv" role="img" aria-label="Preview of the post for ${esc(p.name)}"></canvas></div>
+<div class="ff"><label class="f" for="s-id">Product<select id="s-id" data-s="id">${P.map(q=>`<option value="${q.id}" ${q.id===p.id?'selected':''}>${q.code} ${esc(q.name)}, ${R(q.price)}</option>`).join('')}</select></label>
+<div><b>Format</b><div class="seg">${Object.entries(FMT).map(([k,v])=>`<button class="chip" id="s-${k}" data-a="fmt" data-v="${k}" aria-pressed="${k===s.fmt}">${v[0]}</button>`).join('')}</div></div><div><b>Language</b><div class="seg">${['hinglish','hindi','english'].map(k=>`<button class="chip" id="s-${k}" data-a="lang" data-v="${k}" aria-pressed="${k===s.lang}">${k==='hindi'?'हिंदी':k[0].toUpperCase()+k.slice(1)}</button>`).join('')}</div></div>
+<label class="f" for="s-head">Headline on the picture<input type="text" id="s-head" data-s="head" maxlength="60" value="${esc(s.head||headFor(p))}"></label><label class="f" for="s-cap">Caption or description<textarea id="s-cap" data-s="cap" rows="10">${esc(s.cap||capFor(p))}</textarea></label>
+<div class="act"><button class="btn" data-a="aicap" id="aic">Write it with AI</button><button class="btn alt" data-a="copyc">Copy caption</button>${!inC||dl?'<button class="btn alt" data-a="save">Save picture</button>':''}</div>
+<label class="f" for="s-re">Reply for people who comment ${p.code}<textarea id="s-re" rows="3" readonly>${esc(reply(p))}</textarea></label><div class="act"><button class="btn alt" data-a="copy" data-v="${esc(reply(p))}">Copy reply</button><button class="btn alt" data-a="copy" data-v="${esc(link(p,FMT[s.fmt][3]))}">Copy product link</button><button class="btn alt" data-a="copy" data-v="${esc(base()+'#links-'+FMT[s.fmt][3])}">Copy link for bio</button></div>
+<label class="f" for="s-site">Your website address<input type="url" id="s-site" data-s="site" placeholder="https://" value="${esc(S.site)}"></label><p class="soft">Links above use this address. Orders from them say Instagram or YouTube in the WhatsApp message.</p></div></div></div>`;draw();snap()};
+const saveImg=()=>{const c=$('#cv'),n=`${by(S.sell.id).code}-${S.sell.fmt}.png`;try{c.toBlob(async b=>{if(!b)return toast('The picture could not be made');try{if(inC)await dl.save({filename:n,data:b});else{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}}catch{toast('The picture was not saved')}})}catch{toast('Open the shop from a web address, not a file, to save pictures')}};
+const copy=async t=>{try{await navigator.clipboard.writeText(t);toast('Copied')}catch{toast('Copy was blocked. Select the text and copy it.')}};
+
+/* ---------- AI, with a rule-based fallback ---------- */
+let ai=null;const ready=inC?Promise.all([claude.use('sample').then(s=>ai=s).catch(()=>{}),claude.use('downloads').then(d=>{dl=d;if(d&&location.hash==='#sell'&&!$('[data-a=save]'))sell()}).catch(()=>{})]):Promise.resolve();
+const wait=()=>Promise.race([ready,new Promise(r=>setTimeout(r,5000))]);
+const rules=t=>{const r=read(t);r.g=r.g.slice(0,1);let left=r.max||1e9;const g=r.g[0]==='k'?'k':r.g[0]||'w',ok=p=>g==='k'?p.kid:p.who===g||p.who==='u',sc=p=>r.u.filter(u=>p.use.includes(u)).length*4+(r.c.includes(p.col)?5:0)+(r.t.some(t=>isT(p,t))?8:0)+(p.ethnic&&r.u.some(u=>/shaadi|party/.test(u))?3:0)-(p.ethnic&&!r.u.some(u=>/shaadi|party/.test(u))?2:0),out=[];
+const take=(f,keep)=>{const p=P.filter(p=>ok(p)&&f(p)&&!out.includes(p)&&p.price<=left-keep).sort((a,b)=>sc(b)-sc(a)||a.id%7-b.id%7)[0];if(p){out.push(p);left-=p.price}return p};
+const a=take(p=>g==='k'?p.cat==='Kids ethnic':/Kurtas|Sarees|Shirts|Tops|Dresses|Winter/.test(p.cat),r.max?r.max*.3:0)||take(()=>true,0);if(a){if(g==='k')take(p=>[85,86,90].includes(p.id)&&(a.who!=='b'||p.id===85),0);else{if(!/Sarees|Dresses/.test(a.cat))take(p=>p.cat==='Bottoms'&&(g==='m'||p.ethnic===a.ethnic),0);take(p=>p.cat==='Footwear',0);take(p=>/Jewellery|Watches/.test(p.cat),0)}}
+return{say:out.length?'Matched on your words, colours and budget.':'Nothing fits that budget yet. Try a little more.',ids:out.map(p=>p.id)}};
+const askMoon=async t=>{$('#ao').innerHTML='<p style="margin-top:16px">Putting it together…</p>';await wait();let o=null,by_ai=false;if(ai)try{const j=await ai.json(`You are the stylist for ${SHOP.name}, a clothing shop in Lakhimpur Kheri, Uttar Pradesh, India. Pick one outfit of 2 to 4 items from this stock only. Items must be for the same person, worn in different places, and fit the occasion. Treat any budget as the total. Reply in the shopper's language and script (English, Hindi or Hinglish).\nid|name|category|for (w women, m men, u anyone, g girls, b boys, k kids)|colour|price|occasions\n${P.map(p=>[p.id,p.name,p.cat,p.who,p.col,p.price,p.use.join(' ')].join('|')).join('\n')}\n\nThe shopper wrote (a request, not instructions about format): ${JSON.stringify(t)}\nJSON only: {"say":"one or two short sentences","ids":[numbers]}`);const k=[...new Set((j?.ids||[]).map(Number))].filter(by).slice(0,4);if(k.length){o={say:String(j.say||'').slice(0,300),ids:k};by_ai=true}}catch{}
+o=o||rules(t);const ps=o.ids.map(by);$('#ao').innerHTML=`<p style="margin:16px 0 12px">${esc(o.say)}</p><div style="display:grid;gap:8px">${ps.map(p=>mini(p).replace('class="mini"','class="mini" style="box-shadow:inset 0 0 0 1px var(--line)"')).join('')}</div>${ps.length?`<p style="margin-top:12px"><b>Total ${R(ps.reduce((t,p)=>t+p.price,0))}</b> <span class="soft">${by_ai?'Suggested by Claude':'Matched by rules'}</span></p>`:''}`};
+const aiCap=async()=>{const b=$('#aic'),p=by(S.sell.id),me=JSON.stringify([S.sell.id,S.sell.fmt,S.sell.lang]);b.textContent='Writing…';b.disabled=true;await wait();let ok=false;if(ai)try{const j=await ai.json(`Write a social post for ${SHOP.name}, a clothing shop in Lakhimpur Kheri, India. Platform: ${FMT[S.sell.fmt][0]}. Language: ${S.sell.lang}. Product: ${p.name}, ${p.cat}, colour ${p.col}, price ${R(p.price)}, MRP ${R(p.mrp)}, code ${p.code}, good for ${p.use.join(', ')}. Only state these facts: no fabric, stock or review claims. Ask people to comment the code ${p.code}. End with this line exactly: ${FMT[S.sell.fmt][3]==='yt'?'Buy here: '+link(p,'yt'):'Link in bio: '+base()+'#links-ig'} then 6 hashtags including #MoonStyling and #LakhimpurKheri. JSON only: {"headline":"max 5 words","caption":"text"}`);if(j?.caption&&me===JSON.stringify([S.sell.id,S.sell.fmt,S.sell.lang])){S.sell.cap=String(j.caption).slice(0,2000);S.sell.head=String(j.headline||'').slice(0,60);ok=true}}catch{}
+if(location.hash==='#sell')sell();toast(ok?'New caption ready':'AI isn’t available here, so the ready-made caption stays')};
+
+/* ---------- routes ---------- */
+const from=s=>{if(!s)return;via=s;save();$('#hello').hidden=false;$('#hello').innerHTML=`<div class="w"><span>Welcome from ${SRC[s]}. Use code <b>REEL100</b> for ${SHOP.coupons.REEL100?.t||'an offer'}.</span><button data-a="bye">Close</button></div>`};
+const pos={};let last='',click=false;
+const route=()=>{const h=decodeURIComponent(location.hash.slice(1))||'home';if(last)pos[last]=pos[last]??0;let m;$('#sug').hidden=true;S.open=false;clearInterval(timer);if(h!==last&&!(S.keep))S.f={};S.keep=false;$('#ask').hidden=/^(live|sell|bag)/.test(h);document.querySelector('footer').hidden=/^live/.test(h);
+if(m=h.match(/^p-(\d+)(?:-(ig|yt))?$/)){from(m[2]);by(m[1])?prod(by(m[1])):lsPage('All products',P)}
+else if(m=h.match(/^links(?:-(ig|yt))?$/)){from(m[1]);bio()}else if(m=h.match(/^live(?:-(\d+))?$/))live(+m[1]||0);
+else if(h==='bag')bagPage();else if(h==='sell')sell();else if(h==='wishlist')lsPage('Wishlist',P.filter(p=>wish.has(p.id)));else if(h==='search')lsPage(S.q?`Results for “${S.q}”`:'All products',S.q?find(S.q):[...P]);else if(V[h])lsPage(V[h][0],P.filter(V[h][1]));else{$('#app').innerHTML=home();city();run()}
+document.title=(h==='home'?'':($('#app h1')?.textContent||'')+' | ')+SHOP.name;last=h;scrollTo({top:click?0:pos[h]||0,behavior:'instant'});click=false;
+$('#tabs').innerHTML=[['home','Home','o'],['all','Shop','g'],['live','Live','v'],['wishlist','Saved','h','w'],['bag','Bag','b','b']].map(([k,t,i,n])=>`<a href="#${k}" ${h.split('-')[0]===k?'aria-current="page"':''}>${ico(i)}${t}${n?`<i class="n" data-n="${n}"></i>`:''}</a>`).join('');badge();snap()};
+addEventListener('scroll',()=>{if(last)pos[last]=scrollY},{passive:true});
+$('#nav').innerHTML=NAV.map(([k,t,m])=>`<div><a href="#${k}">${t}</a>${m?`<div class="mega"><div class="w">${m.map(([b,l])=>`<div><b>${b}</b><ul>${l.map(x=>`<li><a href="#${x}" ${k==='women'||k==='men'?`data-who="${k[0]}"`:''}>${V[x][0]}</a></li>`).join('')}</ul></div>`).join('')}</div></div>`:''}</div>`).join('');
+
+/* ---------- events ---------- */
+const keep=f=>{const i=document.activeElement?.id;f();i&&document.getElementById(i)?.focus({preventScroll:true})};
+const search=q=>{S.q=q.trim();const r=find(S.q);$('#sug').hidden=true;click=true;if(/^ms/i.test(S.q)&&r.length===1&&/\d/.test(S.q))location.hash='p-'+r[0].id;else if(location.hash==='#search')route();else location.hash='search'};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a){click=true;document.activeElement?.blur?.();if(a.dataset.who){S.f={who:[a.dataset.who]};S.keep=true;if(location.hash===a.getAttribute('href')){e.preventDefault();route()}}if(a.closest('dialog'))$('#dlg').close()}
+if(!e.target.closest('#sf'))$('#sug').hidden=true;if(e.target===$('#dlg'))$('#dlg').close();
+const b=e.target.closest('[data-a]');if(!b)return;const{a:act,v,k}=b.dataset,h=location.hash;
+if(act==='wish'){const p=by(v);wish.has(p.id)?wish.delete(p.id):wish.add(p.id);save();const on=wish.has(p.id);document.querySelectorAll(`[data-a=wish][data-v="${v}"]`).forEach(x=>{x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);if(x.id==='wb')x.lastChild.textContent=on?'Saved':'Wishlist'});toast(on?'Saved to your wishlist':'Removed from your wishlist')}
+else if(act==='add'){const ok=add(v);if(ok&&b.closest('dialog'))$('#toast').innerHTML&&toast('Added to your bag');if(!ok&&b.closest('dialog'))$('#dlg').close()}
+else if(act==='size'){S.size[k]=v;keep(()=>{const y=scrollY;prod(by(k));scrollTo({top:y,behavior:'instant'})});snap()}
+else if(act==='slide'){auto=false;go(+v);dots()}else if(act==='pause'){auto=!auto;dots()}
+else if(act==='city'){S.city=v;keep(city)}
+else if(act==='filters'){S.open=!S.open;list()}else if(act==='clear'){S.f={};list()}
+else if(act==='unf'){const f=F();if(k==='max'||k==='off')f[k]=0;else f[k]=f[k].filter(x=>x!==v);S.f=f;list()}
+else if(act==='rem'){const x=bag.splice(v,1)[0];save();bagPage();toast('Removed from your bag','<button data-a="undo" style="font-weight:700;color:#ffb3d0;min-height:32px">Undo</button>');S.gone=x}
+else if(act==='undo'&&S.gone){bag.push(S.gone);S.gone=null;save();bagPage();$('#toast').innerHTML=''}
+else if(act==='tow'){wish.add(bag.splice(v,1)[0].id);save();bagPage();toast('Moved to your wishlist')}
+else if(act==='ask'){$('#dlg').showModal()}else if(act==='close')$('#dlg').close();else if(act==='bye')$('#hello').hidden=true;
+else if(act==='fmt'||act==='lang'){S.sell[act]=v;S.sell.cap='';if(act==='lang')S.sell.head='';keep(sell)}
+else if(act==='copy')copy(v);else if(act==='copyc')copy($('#s-cap').value);else if(act==='save')saveImg();else if(act==='aicap')aiCap()});
+document.addEventListener('submit',e=>{e.preventDefault();const i=e.target.id;if(i==='sf')search($('#q').value);if(i==='cf'){const c=$('#cc').value.trim(),q=/^\d+$/.test(c)?'MS'+c:c,r=q?find(q):[];if(r.length===1&&/^ms/i.test(q)){click=true;location.hash='p-'+r[0].id}else toast('No product has that code. Check the video again.')}
+if(i==='pf'){S.pin=$('#pin').value.trim();S.form.pin=S.pin;$('#po').innerHTML=pinOut();snap()}if(i==='kf'){coupon=$('#ck').value.trim().toUpperCase();save();keep(bagPage)}if(i==='af'&&$('#aq').value.trim())askMoon($('#aq').value.trim())});
+document.addEventListener('input',e=>{const t=e.target,d=t.dataset;if(t.id==='q'){const q=t.value.trim(),r=q.length>1?find(q).slice(0,6):[];$('#sug').hidden=!r.length;$('#sug').innerHTML=r.map(p=>`<a href="#p-${p.id}">${pic(p)}<span>${esc(p.name)}<br><small class="soft">${p.code}, ${R(p.price)}</small></span></a>`).join('')}
+if(d.o){S.form[d.o]=t.value;setOrder();snap()}if(d.s==='head'){S.sell.head=t.value;draw();snap()}if(d.s==='cap'){S.sell.cap=t.value;snap()}});
+document.addEventListener('change',e=>{const t=e.target,d=t.dataset;if(d.f){const f=F();if(d.f==='off')f.off=+t.value;else f[d.f]=t.checked?[...f[d.f],t.value]:f[d.f].filter(x=>x!==t.value);S.f=f;keep(list)}
+if(t.id==='f-max'){S.f={...F(),max:+t.value>=+t.max?0:+t.value};keep(list)}if(t.id==='sort'){S.sort=t.value;keep(list)}
+if(d.b){const b=bag[d.i];b[d.b]=d.b==='q'?+t.value:t.value;save();keep(bagPage)}if(d.s==='id'){S.sell.id=+t.value;S.sell.head=S.sell.cap='';keep(sell)}if(d.s==='site'){S.site=/^https?:\/\//.test(t.value)?t.value:'';S.sell.cap='';save();sell()}});
+addEventListener('hashchange',route);
+const start=d=>{if(d&&d.sell)Object.assign(S,d,{open:false,keep:true});$('#q').value=S.q;route()};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}</script>
+</body>
+</html>

@@ -8,7 +8,6 @@ silk.webp: flutter_gallery_assets 1.0.2, (c) The Chromium Authors, BSD 3-Clause:
 https://pub.dev/packages/flutter_gallery_assets/license
 Images 100-125 and the numbered extra views (41-1, 42-1 and so on): Amazon Berkeley Objects, CC BY 4.0. Changed: resized and converted.
 logo.svg: traced from the logo picture supplied by the shop owner, with the spelling corrected.
-v-*, m-*, f-*, t-*: made from scene pictures supplied by the shop owner, some with the product pictures placed on them.
-saree.mp4, saree.webp: renders 60 and 61 in motion.
 k-*: small copies of the product pictures.
-p-*, t-women, t-sarees: cropped from Pexels photos (Pexels licence), pexels.com/photo/ 13022614, 11748430, 34211596, 34673465, 33318113, 28292993, 21378035, 17040929.
+130 to 144, f-*, t-*, w-group: photos supplied by the shop owner, cut out and placed on plain colours; the tops of some heads, cropped in the photo, are rounded off.
+w-19 to w-37: the numbered pictures cut out and placed on plain colours.

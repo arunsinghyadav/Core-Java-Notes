@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hemline outlet</title>
-<meta name="claude:search" content="Home page for Hemline, a clothing outlet in Lakhimpur Kheri, Uttar Pradesh, India. A smooth photo slider opens the page, then shoppers search in plain words, get outfits from an AI stylist, match pieces to a photo, see store hours and send their bag as a WhatsApp order. Prices in rupees, light theme, models on soft pastel colour. Also: fashion storefront, ecommerce landing page.">
+<meta name="claude:search" content="Home page for Hemline, a clothing outlet in Lakhimpur Kheri, Uttar Pradesh, India. A smooth photo slider opens the page, then shoppers browse kurtas, sarees, kidswear and western wear, search in plain words, get outfits from an AI stylist, match pieces to a photo, see store hours and send their bag as a WhatsApp order. Prices in rupees, light theme, models on soft pastel colour. Also: fashion storefront, ecommerce landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&family=Outfit:wght@300..700&family=Poppins:wght@500&display=swap">
@@ -50,6 +50,9 @@ nav{display:flex;gap:26px}nav a{color:inherit;text-decoration:none;font-weight:5
 .dt{width:44px;height:44px;border:0;background:none;padding:0;display:grid;place-items:center}.dt i{display:block;width:32px;height:5px;border-radius:9px;background:#181a2238;overflow:hidden}.dt i:after{content:"";display:block;height:100%;width:0;background:var(--ink)}
 .dt[aria-current=true] i:after{width:100%}.play .dt[aria-current=true] i:after{animation:fill 6.5s linear}@keyframes fill{from{width:0}}
 
+.types{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.types button{position:relative;border:0;padding:0;border-radius:var(--r);background:var(--f);overflow:hidden;height:clamp(280px,31vw,400px);text-align:left}
+.types .fig{position:absolute;inset:0}.types .fig.flat img{top:44%;max-height:74%}.types b{position:absolute;left:10px;right:10px;bottom:10px;background:#fff;border-radius:18px;padding:12px 16px;font:500 20px/1.2 Outfit,sans-serif}.types small{display:block;font:15px/1.4 Figtree,sans-serif;color:var(--soft)}
+.sd .kc{z-index:1}.sd.hi .im{top:0}
 .wh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);background:var(--mint);border-radius:32px;overflow:hidden}.wh>div:first-child{padding:clamp(24px,4vw,56px)}
 .wh dl{margin:26px 0;display:grid;gap:16px}.wh dt{font-weight:600}.wh dd{margin:0}.wh>img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;min-height:320px}
 .open{display:inline-block;background:#fff;border-radius:99px;padding:8px 16px;font-weight:600;margin-top:16px}
@@ -63,12 +66,13 @@ nav{display:flex;gap:26px}nav a{color:inherit;text-decoration:none;font-weight:5
 .pc:first-child{grid-row:1/3;min-height:594px}.pc:nth-child(4){grid-column:2/4}
 .fig{position:relative;flex:1;overflow:hidden;width:100%;border:0;background:none;padding:0;display:block}
 .fig img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:94%;width:auto;max-width:none;transition:transform .7s var(--e);transform-origin:50% 60%}
-.fig.full img{height:92%;bottom:3%}.fig.zoom img{height:158%;bottom:auto;top:6%}.fig.acc img{height:auto;width:auto;max-height:68%;max-width:66%;top:50%;bottom:auto;transform:translate(-50%,-50%)}
-@media(hover:hover){.fig:hover img{transform:translateX(-50%) scale(1.05)}.fig.acc:hover img{transform:translate(-50%,-50%) scale(1.07) rotate(-3deg)}}
+.fig.full img{height:92%;bottom:3%}.fig.zoom img{height:158%;bottom:auto;top:6%}.fig.cov img{inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;transform:none}.fig.top img{top:0;bottom:auto;height:95%}
+.fig.flat img{height:auto;width:auto;max-height:86%;max-width:84%;top:50%;bottom:auto;transform:translate(-50%,-50%)}.fig.acc img{height:auto;width:auto;max-height:68%;max-width:66%;top:50%;bottom:auto;transform:translate(-50%,-50%)}
+@media(hover:hover){.fig:hover img{transform:translateX(-50%) scale(1.05)}.fig.cov:hover img{transform:scale(1.05)}.fig.top:hover img{transform-origin:50% 0}.fig.flat:hover img{transform:translate(-50%,-50%) scale(1.04)}.fig.acc:hover img{transform:translate(-50%,-50%) scale(1.07) rotate(-3deg)}}
 .cap{position:relative;margin:0 10px 10px;background:#fff;border-radius:18px;padding:12px 14px;display:flex;gap:10px;align-items:center}
 .cap div{flex:1;line-height:1.35}.cap b{font-weight:600}.cap small{display:block;font-size:14px;color:var(--soft)}
 .sum{display:flex;align-items:center;gap:14px 24px;flex-wrap:wrap;margin-top:20px}.sum .num{font-size:36px}.sum s,.pr s{color:var(--soft)}.sum .sp{flex:1}
-.pc:nth-child(4) .fig:not(.acc,.full) img{height:205%;bottom:auto;top:5%}
+.pc:nth-child(4) .fig:not(.acc,.full,.cov,.flat,.top) img{height:205%;bottom:auto;top:5%}
 .pc:nth-child(3):last-child{grid-column:2/4}.pc:nth-child(2):has(+ :last-child:nth-child(3)){grid-column:2/4}.pc:nth-child(2):last-child{grid-area:1/2/3/4}
 .busy #pieces{opacity:.45;transition:opacity .3s}
 .dots i{display:inline-block;width:8px;height:8px;margin-right:5px;border-radius:50%;background:var(--blue);animation:b 1s infinite}.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}@keyframes b{50%{transform:translateY(-6px);opacity:.4}}
@@ -126,7 +130,7 @@ dialog[open]{animation:up .4s var(--e)}
 #toast{position:fixed;inset:auto auto 24px 50%;translate:-50% 0;margin:0;border:0;background:var(--ink);color:#fff;padding:14px 22px;border-radius:99px;font-weight:500;max-width:calc(100vw - 32px);z-index:50}
 
 @media(max-width:1020px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}.bento{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:760px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.q{grid-template-columns:minmax(0,1fr)}.q>.pht img{height:330px;object-position:50% 20%}.q .t{padding:22px}
+@media(max-width:760px){.types{grid-template-columns:1fr 1fr}.sd .kc{display:none}.sd.hi .im{top:48%}.sd.kd .im img{height:auto!important;width:44%;bottom:24%!important}.sd.hi .so{bottom:20%!important;height:78%!important}.sd .so{left:50%!important}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.q{grid-template-columns:minmax(0,1fr)}.q>.pht img{height:330px;object-position:50% 20%}.q .t{padding:22px}
 #pieces{grid-template-columns:1fr 1fr;grid-template-rows:auto}.pc:first-child{grid-area:auto/1/auto/3;min-height:460px}.pc:nth-child(4){grid-column:1/3}.pc:nth-child(2):has(+ :last-child:nth-child(3)),.pc:nth-child(3):last-child{grid-column:auto}.pc:nth-child(2):last-child{grid-area:auto/1/auto/3}
 .sd{height:clamp(600px,88svh,700px)}.sd .in{align-items:start;padding-top:104px}.sd .tx{width:100%}.sd p{margin:10px 0 16px;font-size:17px}.sd .im{inset:48% 0 0}.sd:before{width:120vw;right:-10%;bottom:-20%}.wh{grid-template-columns:minmax(0,1fr)}
 .ctl{bottom:14px}.ctl .in{width:max-content;margin:0 0 0 max(3vw,16px);background:#fff;border-radius:99px;padding-right:10px;gap:0}.dt{width:34px}.dt i{width:24px}.ctl .rnd.ar{display:none}
@@ -142,17 +146,20 @@ nav{display:none}.cap{flex-wrap:wrap;margin:0 6px 6px;padding:10px}.cap div{flex
 <main>
 <section id="home" aria-roledescription="carousel" aria-label="Highlights">
 <div id="sl" tabindex="0">
-<div class="sd" style="--f:var(--butter)"><div class="im"><img src="img/33c.webp" alt="" style="--h:86%;--x:72%;--d:90px"><img src="img/23c.webp" alt="" style="--h:92%;--x:34%;--d:190px"></div><div class="in"><div class="tx"><h1>Good clothes at outlet prices, in Lakhimpur Kheri</h1><p>Shirts, tees, jackets and bags. Every piece is below its original price, starting at ₹199.</p><a class="btn" href="#shop">Shop the outlet</a></div></div></div>
-<div class="sd" style="--f:var(--blush)"><div class="im"><img src="img/22c.webp" alt="" style="--h:84%;--x:70%;--d:90px"><img src="img/30c.webp" alt="" style="--h:92%;--x:30%;--d:190px"></div><div class="in"><div class="tx"><h2>Shaadi season, sorted</h2><p>Easy, polished pieces for the day functions, the dinner and the long drive home.</p><button class="btn" data-find="shaadi">See wedding picks</button></div></div></div>
+<div class="sd" style="--f:var(--butter)"><div class="im"><img src="img/33c.webp" alt="" style="--h:86%;--x:72%;--d:90px"><img src="img/23c.webp" alt="" style="--h:92%;--x:34%;--d:190px"></div><div class="in"><div class="tx"><h1>Good clothes at outlet prices, in Lakhimpur Kheri</h1><p>Kurtas, sarees, kidswear and everyday basics. Every piece is below its original price, starting at ₹199.</p><a class="btn" href="#shop">Shop the outlet</a></div></div></div>
+<div class="sd hi" style="--f:var(--blush)"><div class="im"><img class="so" src="img/60c.webp" alt="" style="--h:74%;--x:20%;--d:90px;bottom:6%"><img class="kc" src="img/40c.webp" alt="" style="--h:100%;--x:70%;--d:190px"></div><div class="in"><div class="tx"><h2>Shaadi season, sorted</h2><p>Brocade kurtas, bordered sarees and lehenga sets for every function on the list.</p><button class="btn" data-find="shaadi">See wedding picks</button></div></div></div>
+<div class="sd kd" style="--f:var(--mint)"><div class="im"><img src="img/81c.webp" alt="" style="--h:72%;--x:26%;--d:90px;bottom:9%"><img src="img/83c.webp" alt="" style="--h:74%;--x:74%;--d:190px;bottom:7%"></div><div class="in"><div class="tx"><h2>Little ones, dressed up</h2><p>Kurta sets, lehengas, shoes and school bags for ages 2 to 11.</p><button class="btn" data-go="Kids">Shop kidswear</button></div></div></div>
 <div class="sd" style="--f:var(--sky)"><div class="im"><img src="img/0c.webp" alt="" style="--h:46%;--x:80%;--d:80px"><img src="img/25c.webp" alt="" style="--h:94%;--x:38%;--d:190px"></div><div class="in"><div class="tx"><h2>Packed for Dudhwa</h2><p>Field jackets, hats and rucksacks for a cold morning at the national park.</p><button class="btn" data-find="Dudhwa safari">Shop outdoor pieces</button></div></div></div>
 <div class="sd" style="--f:var(--lilac)"><div class="im"><img src="img/20c.webp" alt="" style="--h:84%;--x:74%;--d:90px"><img src="img/31c.webp" alt="" style="--h:90%;--x:34%;--d:190px"></div><div class="in"><div class="tx"><h2 lang="hi">नमस्ते, लखीमपुर खीरी</h2><p>Come in, try things on and take your time. We’re open every day.</p><a class="btn" href="#visit">Visit the store</a></div></div></div>
 </div>
 <div class="ctl"><div class="in"><button class="rnd" id="pp" aria-label="Pause slides"></button><button class="rnd ar" id="s0" aria-label="Previous slide"><svg class="ic" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="rnd ar" id="s1" aria-label="Next slide"><svg class="ic" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><span id="dts" style="display:flex"></span></div></div>
 </section>
 
+<section style="padding-bottom:0"><div class="in"><h2 style="margin-bottom:24px">What are you shopping for?</h2><div class="types" id="types"></div></div></section>
+
 <section id="shop"><div class="in">
 <h2>Search the way you’d say it</h2>
-<div class="bar sbar"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg><input id="q" type="search" aria-label="Search the shop" placeholder="Something blue for the office under ₹1,000" autocomplete="off"></div>
+<div class="bar sbar"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg><input id="q" type="search" aria-label="Search the shop" placeholder="Kids kurta under ₹1,000" autocomplete="off"></div>
 <div class="chips" id="cats"></div><p class="und" id="und" aria-live="polite"></p>
 <div id="grid"></div><div class="more"><button class="btn alt" id="more"></button></div>
 </div></section>
@@ -170,6 +177,8 @@ nav{display:none}.cap{flex-wrap:wrap;margin:0 6px 6px;padding:10px}.cap div{flex
 <div class="sum"><span class="num" id="ltot"></span><s id="lwas"></s><span class="sp"></span><button class="btn alt" id="again">Try another</button><button class="btn" id="addall">Add all to bag</button></div>
 </div></section>
 
+<section style="padding-top:0"><div class="in"><div class="wh" style="background:var(--butter)"><div><h2>A saree in every colour of the rack</h2><p class="lead" style="color:inherit">Paisley, lotus and floral prints with contrast borders. Each one is 5.5 metres and comes with a blouse piece.</p><button class="btn" data-go="Sarees" style="margin-top:24px">Shop sarees</button></div><img src="img/silk.webp" alt="Skeins of dyed silk thread in bright colours hanging on a rail" loading="lazy" style="object-position:75% 50%"></div></div></section>
+
 <section id="tools" style="padding-top:0"><div class="in">
 <h2>Find your style faster</h2>
 <div class="bento">
@@ -186,7 +195,7 @@ nav{display:none}.cap{flex-wrap:wrap;margin:0 6px 6px;padding:10px}.cap div{flex
 <dl><div><dt>Address</dt><dd id="adr"></dd></div><div><dt>Hours</dt><dd id="hrs"></dd></div><div><dt>Phone and WhatsApp</dt><dd id="tel"></dd></div><div><dt>Payment</dt><dd>UPI, cards and cash</dd></div></dl>
 <div class="chips"><a class="btn" id="map" target="_blank" rel="noopener">Get directions</a></div></div><img src="img/23.webp" alt="Man smiling in a blue chambray overshirt" loading="lazy"></div></div></section>
 </main>
-<footer><div class="in g"><a class="logo" href="#home">Hemline</a><p>Lakhimpur Kheri, Uttar Pradesh. Demo shop: the name, prices, address, phone and hours are samples. Photos come from Google’s open-source Shrine demo (Apache 2.0), with backgrounds removed for some.</p><div class="fl"><a href="#shop">Shop</a><a href="#look">AI stylist</a><a href="#tools">Find your style</a><a href="#visit">Visit us</a></div></div></footer>
+<footer><div class="in g"><a class="logo" href="#home">Hemline</a><p>Lakhimpur Kheri, Uttar Pradesh. Demo shop: the name, prices, address, phone and hours are samples. Photos: Google’s Shrine and Flutter Gallery demos, and <a href="https://amazon-berkeley-objects.s3.amazonaws.com/index.html">Amazon Berkeley Objects</a> (CC BY 4.0), backgrounds removed. Sarees, men’s kurtas and kids’ outfits are renders made from its fabric photos.</p><div class="fl"><a href="#shop">Shop</a><a href="#look">AI stylist</a><a href="#tools">Find your style</a><a href="#visit">Visit us</a></div></div></footer>
 
 <button class="btn" id="fab"><svg class="ic" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Ask the stylist</button>
 <div id="chat" role="dialog" aria-label="Stylist chat" hidden><div class="hd"><div><b>Your stylist</b><br><small id="mode"></small></div><button class="rnd" id="cx" style="background:#fff" aria-label="Close chat"><svg class="ic" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
@@ -204,12 +213,43 @@ open:10,close:21};    // 24-hour clock, India time, every day
 const MONEY=n=>'₹'+n.toLocaleString('en-IN');
 // id, name, category, colour name, hex, price, was, warmth 1-5, tags, card colour, framing
 const RAW=[
-[25,'Olive field jacket','Jackets','green','#66703f',1799,3199,4,'travel weekend outdoors casual rugged','butter',''],
-[33,'Ribbed coral tee','Tops','pink','#dc7f76',499,849,2,'weekend date casual bright summer','mint',''],
+[40,'Fuchsia brocade kurta','Kurtas','pink','#c2185b',1499,2799,2,'wedding party dinner ethnic women statement','blush','cov'],
+[60,'Red paisley saree','Sarees','red','#c62f2a',2199,3999,1,'wedding party dinner ethnic women classic','butter','flat'],
+[81,'Kids’ mustard kurta set','Kids','yellow','#cf9a35',749,1349,2,'wedding party ethnic boy festive','sky','flat'],
 [23,'Chambray overshirt','Shirts','blue','#4c7dae',949,1699,3,'weekend travel casual date layer','blush',''],
-[36,'White tee dress','Dresses','white','#f2f2f4',899,1549,1,'dinner date party summer beach smart minimal','sky','full'],
+[44,'Crimson border kurta','Kurtas','red','#b0122f',1099,1999,2,'party ethnic women casual work festive','mint','cov'],
+[62,'Black lotus saree','Sarees','black','#1c181a',1999,3599,1,'wedding party dinner ethnic women date','lilac','flat'],
+[82,'Girls’ pink lehenga set','Kids','pink','#e58ba0',1199,2199,2,'wedding party ethnic girl festive','mint','flat'],
+[25,'Olive field jacket','Jackets','green','#66703f',1799,3199,4,'travel weekend outdoors casual rugged','butter',''],
+[71,'Men’s navy floral kurta','Kurtas','blue','#1f2f5c',1199,2199,2,'wedding party dinner ethnic men festive','butter','flat'],
+[33,'Ribbed coral tee','Tops','pink','#dc7f76',499,849,2,'weekend date casual bright summer','mint',''],
+[61,'Turquoise floral saree','Sarees','blue','#25b3b5',1899,3449,1,'wedding party dinner ethnic women summer','blush','flat'],
+[46,'Teal paisley-trim kurta','Kurtas','blue','#1d6381',899,1649,2,'work ethnic women casual smart','butter','cov'],
+[85,'Kids’ blue trainers','Kids','blue','#2f4390',699,1299,0,'casual weekend boy girl everyday shoes','blush','acc'],
+[41,'Yellow lotus kurta','Kurtas','yellow','#d9c42a',849,1549,1,'party ethnic women summer bright festive','lilac','cov'],
+[83,'Girls’ blue lehenga set','Kids','blue','#34658c',1299,2399,2,'wedding party ethnic girl festive','butter','flat'],
+[70,'Men’s cream kurta','Kurtas','beige','#e6d6a4',999,1849,1,'wedding party dinner ethnic men summer classic','sky','flat'],
+[63,'Cream and red saree','Sarees','beige','#e9ddb0',1749,3199,1,'wedding party dinner ethnic women classic minimal work','mint','flat'],
+[49,'Ivory kurta, brocade cuffs','Kurtas','white','#ece6da',949,1749,1,'work ethnic women smart minimal interview','sage','cov'],
+[43,'Black lotus kurta','Kurtas','black','#231f20',899,1649,2,'party dinner date ethnic women','sky','cov'],
+[80,'Kids’ sky blue kurta set','Kids','blue','#6cc3dd',699,1249,2,'wedding party ethnic boy festive summer','butter','flat'],
+[64,'Pink lotus saree','Sarees','pink','#e58ba0',1849,3349,1,'wedding party dinner ethnic women bright','sky','flat'],
+[48,'Blush embroidered kurta','Kurtas','pink','#eda9a4',1249,2299,1,'wedding party dinner ethnic women smart','sage','cov'],
+[84,'Girls’ coral and teal frock','Kids','pink','#ef8a78',649,1199,1,'party casual girl summer bright','lilac','flat'],
+[45,'Navy embroidered kurta','Kurtas','blue','#1f3564',1049,1899,2,'work ethnic women smart dinner','blush','cov'],
+[42,'Pink lotus kurta','Kurtas','pink','#e8808f',899,1649,1,'party ethnic women festive bright','butter','cov'],
+[47,'Red festive kurta','Kurtas','red','#d3322f',899,1649,2,'party ethnic women festive bright','mint','cov'],
+[50,'Block-print palazzos','Bottoms','pink','#d9a59d',699,1249,1,'ethnic women casual summer work party','sky','top'],
+[51,'Gold cigarette trousers','Bottoms','gold','#c9a050',749,1349,2,'wedding party dinner ethnic women smart','blush','top'],
+[52,'Ikat long skirt','Bottoms','grey','#6d6d72',849,1549,1,'ethnic women casual weekend dinner','butter','top'],
+[86,'Girls’ yellow flower shoes','Kids','yellow','#e3b81e',749,1399,0,'party casual girl festive shoes','sky','acc'],
+[90,'Girls’ pink ballet shoes','Kids','pink','#efb9c4',699,1299,0,'wedding party girl festive shoes','sage','acc'],
+[87,'Kids’ school backpack','Kids','blue','#1f4a80',599,1099,0,'casual travel everyday boy girl','blush','acc'],
+[88,'Bear hat and mittens','Kids','brown','#8d6040',349,649,5,'cosy winter boy girl','mint','acc'],
+[89,'Girls’ pink sun hat','Kids','pink','#d0427e',299,549,0,'summer beach outdoors girl','butter','acc'],
+[36,'White tee dress','Dresses','white','#f2f2f4',899,1549,1,'dinner date party summer beach smart minimal women','sky','full'],
 [24,'Mint crew sweatshirt','Knitwear','green','#bfe3dc',799,1399,4,'home weekend casual cosy bright','lilac',''],
-[30,'Indigo wrap blouse','Tops','blue','#3d5f8f',899,1699,2,'work dinner date smart feminine interview','blush',''],
+[30,'Indigo wrap blouse','Tops','blue','#3d5f8f',899,1699,2,'work dinner date smart feminine interview women','blush',''],
 [37,'Striped turtleneck','Knitwear','black','#33343c',849,1499,4,'work date classic smart cosy winter','butter','zoom'],
 [19,'Dusty rose lounge set','Sets','pink','#c9a29d',1299,2349,4,'home travel cosy casual lounge','mint','full'],
 [8,'Navy leather tote','Bags','blue','#2d3a5e',1949,3499,0,'work travel dinner smart interview everyday','sky','acc'],
@@ -219,26 +259,27 @@ const RAW=[
 [20,'Pale blue boatneck','Knitwear','blue','#bac8d9',899,1599,3,'weekend home casual minimal','butter',''],
 [26,'Long poplin shirt','Shirts','white','#f1f2f6',849,1499,2,'work wedding party smart minimal','sage','zoom'],
 [29,'Plaid wool scarf','Accessories','orange','#a8683f',549,1049,5,'winter outdoors cosy travel weekend','sky',''],
-[27,'Slim charcoal trousers','Trousers','grey','#34353c',999,1749,3,'work dinner interview smart minimal date','blush','full'],
-[4,'Brass arch earrings','Accessories','gold','#ab8c4c',499,899,0,'dinner party date wedding statement','lilac','acc'],
+[27,'Slim charcoal trousers','Bottoms','grey','#34353c',999,1749,3,'work dinner interview smart minimal date','blush','full'],
+[4,'Brass arch earrings','Accessories','gold','#ab8c4c',499,899,0,'dinner party date wedding statement ethnic women','lilac','acc'],
 [31,'Faded denim shirt','Shirts','blue','#93afc9',899,1649,3,'weekend casual travel classic layer','butter',''],
 [1,'Amber sunglasses','Accessories','orange','#c88b5a',699,1299,0,'beach summer travel outdoors casual weekend','mint','acc'],
-[35,'White straight jeans','Trousers','white','#eeeef1',949,1699,2,'summer weekend date casual smart','sage','full'],
+[35,'White straight jeans','Bottoms','white','#eeeef1',949,1699,2,'summer weekend date casual smart','sage','full'],
 [28,'Sea-glass tee','Tops','blue','#c3dce4',399,699,1,'beach summer weekend casual','blush',''],
 [0,'Slate canvas rucksack','Bags','grey','#3a4a53',1449,2599,0,'travel outdoors weekend casual rugged work','butter','acc'],
 [22,'Fine-stripe Oxford','Shirts','grey','#dcdde3',899,1549,2,'work interview smart classic wedding','mint',''],
 [2,'Tan leather belt','Accessories','brown','#8a452c',599,999,0,'work smart classic interview casual everyday','sky','acc'],
 [21,'Cream pocket tee','Tops','beige','#ece3d3',399,699,1,'weekend casual summer minimal home','sage','zoom'],
-[3,'Fine bead necklace','Accessories','gold','#b9a27a',499,899,0,'date party dinner wedding feminine beach','blush','acc'],
+[3,'Fine bead necklace','Accessories','gold','#b9a27a',499,899,0,'date party dinner wedding feminine beach ethnic women','blush','acc'],
 [5,'Varsity crew socks','Accessories','white','#e6e6ea',199,299,3,'home casual cosy weekend lounge everyday','lilac','acc']];
-const P=RAW.map(([id,name,cat,col,hex,price,was,warm,tags,f,z])=>({id,name,cat,col,hex,price,was,warm,tags:tags.split(' '),f:`var(--${f})`,z,one:/acc/.test(z)||id===29}));
-const SIZES=['XS','S','M','L','XL'];
+const P=RAW.map(([id,name,cat,col,hex,price,was,warm,tags,f,z])=>({id,name,cat,col,hex,price,was,warm,tags:tags.split(' '),f:`var(--${f})`,z,acc:cat!=='Kids'&&(z==='acc'||id===29)})).map(p=>({...p,one:p.acc||p.cat==='Sarees'||[87,88,89].includes(p.id),
+sizes:p.tags.includes('shoes')?['UK 7','UK 8','UK 9','UK 10','UK 11']:p.cat==='Kids'?['2-3Y','4-5Y','6-7Y','8-9Y','10-11Y']:['XS','S','M','L','XL']}));
+const oneName=p=>p.cat==='Sarees'?'5.5 m, with blouse piece':'One size';
 /* -------------------------------------------------------------------------------------------------------- */
 const $=s=>document.querySelector(s),by=id=>P.find(p=>p.id===+id),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const fig=(p,tag='span',at='')=>`<${tag} class="fig ${p.z}" ${at}><img src="img/${p.id}c.webp" alt="" loading="lazy"></${tag}>`;
 const mini=(p)=>`<button data-q="${p.id}" style="--f:${p.f}">${fig(p)}${esc(p.name)}<br>${MONEY(p.price)}</button>`;
-const isMain=p=>/Tops|Shirts|Dresses|Knitwear|Sets/.test(p.cat),isAcc=p=>p.one;
+const isMain=p=>/Tops|Shirts|Dresses|Knitwear|Sets|Kurtas|Sarees/.test(p.cat),isAcc=p=>p.acc,eth=p=>/Kurtas|Sarees/.test(p.cat);
 const S={look:null,q:'',cat:'All',all:false,taste:{},picks:0,chest:96,ease:8,chat:[],pair:0,plan:''};
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch{return d}},store=()=>{try{localStorage.setItem('hl',JSON.stringify({bag,saved:[...saved],taste:S.taste,picks:S.picks,chest:S.chest,ease:S.ease}))}catch{}};
 const old=load('hl',{});let bag=(old.bag||[]).filter(b=>by(b.id)),saved=new Set(old.saved||[]),gone=null;
@@ -253,24 +294,29 @@ const waitAI=()=>Promise.race([ready,new Promise(r=>setTimeout(r,5000))]);
 const LIST=P.map(p=>`${p.id}|${p.name}|${p.cat}|${p.col}|${MONEY(p.price)}|warmth ${p.warm}/5|${p.tags.join(' ')}`).join('\n');
 const why=e=>({rate_limited:'The AI stylist is busy, so this is a rule-based match. Try again in a minute.',not_granted:'AI is switched off here, so this is a rule-based match.'})[e?.code]||'The AI stylist didn’t answer, so this is a rule-based match.';
 
-const LOCAL=`The shop is in Lakhimpur Kheri, Uttar Pradesh, India: very hot summers, humid monsoon, cold foggy winters. Prices are in rupees. Know Indian occasions (shaadi, haldi, Diwali, Eid, Holi, college, office). The stock is western wear, so never claim to have kurtas or sarees. Reply in the shopper's own language and script: English, Hindi or Hinglish.`;
-const WORDS={work:'work office meeting job desk presentation',interview:'interview',dinner:'dinner restaurant rooftop drinks bar evening',date:'date romantic anniversary',party:'party birthday club celebration festive festival diwali eid holi navratri puja',wedding:'wedding shaadi shadi baraat reception sangeet haldi mehendi ceremony guest formal',weekend:'weekend college brunch coffee chai errands market sunday saturday picnic',travel:'travel flight airport trip train road holiday vacation',beach:'beach pool island sea coast',home:'home sofa lounge couch movie sleep wfh',outdoors:'outdoors outdoor hike hiking walk camping park dudhwa safari jungle',cosy:'cosy cozy snug comfy comfortable soft',smart:'smart elegant dressy polished sharp',casual:'casual relaxed easy simple laid-back stiff',summer:'summer hot sunny heat warm garmi',winter:'winter cold snow chilly freezing autumn rain rainy sardi thand fog foggy',minimal:'minimal plain clean',bright:'bright colourful colorful bold fun',classic:'classic timeless'};
-const COLS={blue:'blue navy indigo denim',white:'white',green:'green olive mint',pink:'pink coral rose',grey:'grey gray charcoal',black:'black dark',yellow:'yellow mustard',beige:'beige cream neutral straw',orange:'orange amber',gold:'gold brass',brown:'brown tan leather'};
-const CATS={Tops:'top tops tee tees t-shirt tshirt blouse',Shirts:'shirt shirts overshirt oxford',Dresses:'dress dresses',Knitwear:'knit knitwear jumper sweater sweatshirt turtleneck',Jackets:'jacket jackets coat',Trousers:'trousers pants jeans bottoms',Sets:'set tracksuit',Bags:'bag bags tote backpack rucksack',Accessories:'accessory accessories jewellery jewelry earrings necklace hat belt scarf socks sunglasses gift'};
-const read=t=>{const w=t.toLowerCase().match(/[a-z-]+/g)||[],hit=m=>Object.keys(m).filter(k=>m[k].split(' ').some(x=>w.includes(x))),lo=t.toLowerCase().replace(/(\d),(?=\d)/g,'$1');
+const LOCAL=`The shop is in Lakhimpur Kheri, Uttar Pradesh, India: very hot summers, humid monsoon, cold foggy winters. Prices are in rupees. Know Indian occasions (shaadi, haldi, Diwali, Eid, Holi, college, office). Stock covers kurtas, sarees, kidswear and western wear. Tags men, women, girl and boy show who a piece is for; pieces without one suit any adult. Never mix kids and adult pieces in one outfit, and pair kurtas with the ethnic-tagged bottoms. Reply in the shopper's own language and script: English, Hindi or Hinglish.`;
+const WORDS={men:'men mens man him husband brother bhai bhaiya papa father boyfriend groom dulha',women:'women womens woman her wife sister didi mummy mother girlfriend bride ladies',girl:'girl girls daughter beti niece',boy:'boy boys son beta nephew',ethnic:'ethnic traditional desi indian festive',work:'work office meeting job desk presentation',interview:'interview',dinner:'dinner restaurant rooftop drinks bar evening',date:'date romantic anniversary',party:'party birthday club celebration festive festival diwali eid holi navratri puja',wedding:'wedding shaadi shadi baraat reception sangeet haldi mehendi ceremony guest formal',weekend:'weekend college brunch coffee chai errands market sunday saturday picnic',travel:'travel flight airport trip train road holiday vacation',beach:'beach pool island sea coast',home:'home sofa lounge couch movie sleep wfh',outdoors:'outdoors outdoor hike hiking walk camping park dudhwa safari jungle',cosy:'cosy cozy snug comfy comfortable soft',smart:'smart elegant dressy polished sharp',casual:'casual relaxed easy simple laid-back stiff',summer:'summer hot sunny heat warm garmi',winter:'winter cold snow chilly freezing autumn rain rainy sardi thand fog foggy',minimal:'minimal plain clean',bright:'bright colourful colorful bold fun',classic:'classic timeless'};
+const COLS={red:'red maroon crimson laal lal',blue:'blue navy indigo denim',white:'white',green:'green olive mint',pink:'pink coral rose',grey:'grey gray charcoal',black:'black dark',yellow:'yellow mustard',beige:'beige cream neutral straw',orange:'orange amber',gold:'gold brass',brown:'brown tan leather'};
+const CATS={Kurtas:'kurta kurtas kurti kurtis kameez',Sarees:'saree sarees sari saris',Kids:'kids kid kidswear child children baby bachcha bachche bachchon toddler school daughter beti niece son beta nephew girls boys girl boy',Tops:'top tops tee tees t-shirt tshirt blouse',Shirts:'shirt shirts overshirt oxford',Dresses:'dress dresses',Knitwear:'knit knitwear jumper sweater sweatshirt turtleneck',Jackets:'jacket jackets coat',Bottoms:'trousers pants jeans bottoms',Sets:'tracksuit loungewear',Bags:'bag bags tote backpack rucksack',Accessories:'accessory accessories jewellery jewelry earrings necklace hat belt scarf socks sunglasses gift'};
+const read=t=>{const w=t.toLowerCase().replace(/['’]/g,'').match(/[a-z-]+/g)||[],hit=m=>Object.keys(m).filter(k=>m[k].split(' ').some(x=>w.includes(x))),lo=t.toLowerCase().replace(/(\d),(?=\d)/g,'$1');
 const max=lo.match(/(?:under|below|less than|max|up to|within|budget(?: of)?)\s*(?:₹|rs\.?|inr)?\s*(\d+)/)||lo.match(/(?:₹|rs\.?|inr)\s*(\d+)/),min=lo.match(/(?:over|above|more than)\s*(?:₹|rs\.?|inr)?\s*(\d+)/);
 const warmGarment=/something warm|warm (?!evening|weather|day|night)|keep me warm/.test(lo)||/cold|winter|snow|chilly|freezing|sardi|thand|fog/.test(lo);
 let tags=hit(WORDS);if(warmGarment)tags=tags.filter(x=>x!=='summer');
 const names=P.filter(p=>p.name.toLowerCase().split(/\W+/).some(n=>n.length>4&&w.includes(n))).map(p=>p.id);
 return{tags,cols:hit(COLS),cats:hit(CATS),max:max&&!min?+max[1]:0,min:min?+min[1]:0,warm:warmGarment,cool:tags.includes('summer'),names,words:w}};
+const SEX=['men','women','girl','boy'],clash=(p,g)=>{const has=x=>p.tags.includes(x);return p.cat==='Kids'&&(g.includes('men')||g.includes('women'))&&!g.includes('girl')&&!g.includes('boy')||g.includes('men')&&!g.includes('women')&&has('women')||g.includes('women')&&!g.includes('men')&&has('men')||g.includes('girl')&&!g.includes('boy')&&has('boy')&&!has('girl')||g.includes('boy')&&!g.includes('girl')&&has('girl')&&!has('boy')};
 const score=(p,r)=>r.tags.filter(t=>p.tags.includes(t)).reduce((s,t)=>s+(/summer|winter|bright|casual|minimal|classic/.test(t)?3:7),0)+(r.cols.includes(p.col)?5:0)+(r.cats.includes(p.cat)?5:0)+(r.names.includes(p.id)?6:0)+(!p.one&&r.warm?p.warm-2:0)+(!p.one&&r.cool?3-p.warm:0)+(r.warm&&p.tags.includes('summer')?-4:0)+(S.taste[p.col]||0)*.2;
-const localLook=(text,lead,skip=[])=>{const r=read(text),used=new Set(skip),cap=r.max||1e9;let left=cap;
-const best=(f,keep=0)=>{const c=P.filter(p=>f(p)&&!used.has(p.id)&&p.price<=left-keep).sort((a,b)=>score(b,r)-score(a,r)||a.id%7-b.id%7)[0];if(c){used.add(c.id);left-=c.price}return c};
-const a=lead?by(lead):best(isMain,1200)||best(isMain);if(lead){used.add(a.id);left-=a.price}
-const b=isAcc(a)?best(isMain):/Dresses|Sets/.test(a.cat)?best(p=>/Jackets|Bags/.test(p.cat)||p.tags.includes('layer')):best(p=>p.cat==='Trousers'||(r.warm&&p.cat==='Jackets'));
-const L=[a,b,best(isAcc),best(isAcc)].filter(Boolean);
-return{title:r.tags[0]?`Ready for ${({work:'work',interview:'the interview',dinner:'dinner',date:'the date',party:'the party',wedding:'the wedding',weekend:'the weekend',travel:'the journey',beach:'the beach',home:'a day in',outdoors:'the outdoors'})[r.tags[0]]||'the day'}`:'A look to start from',
-note:`Matched on ${[...r.tags,...r.cols,r.max?'a '+MONEY(r.max)+' budget':''].filter(Boolean).join(', ')||'our most versatile pieces'}. Swap anything you’re not sure about.`,items:L.map(p=>({id:p.id,why:`${p.col[0].toUpperCase()+p.col.slice(1)}, good for ${p.tags.slice(0,2).join(' and ')}`})),by:'rules'}};
+const DAY={work:'work',interview:'the interview',wedding:'the wedding',party:'the party',dinner:'dinner',date:'the date',travel:'the journey',beach:'the beach',outdoors:'the outdoors',weekend:'the weekend',home:'a day in'};
+const localLook=(text,lead,skip=[])=>{const r=read(text),used=new Set(skip),cap=r.max||1e9;let left=cap,g=r.tags;const kid=lead?by(lead).cat==='Kids':r.cats.includes('Kids'),kc=p=>p.cat==='Kids'&&!p.one&&!p.tags.includes('shoes');
+const best=(f,keep=0)=>{const c=P.filter(p=>f(p)&&!used.has(p.id)&&!clash(p,g)&&p.price<=left-keep).sort((a,b)=>score(b,r)-score(a,r)||a.id%7-b.id%7)[0];if(c){used.add(c.id);left-=c.price}return c};
+const a=lead?by(lead):kid?best(kc)||best(p=>p.cat==='Kids'):best(isMain,1200)||best(isMain)||best(()=>true)||P[P.length-1];if(lead){used.add(a.id);left-=a.price}
+g=[...g,...a.tags.filter(x=>SEX.includes(x))];if(a.cat==='Kids'&&g.includes('girl')&&g.includes('boy'))g=g.filter(x=>x!=='boy');let L;
+if(a.cat==='Kids')L=[a,best(p=>p.cat==='Kids'&&p.tags.includes('shoes')),best(p=>p.id===87),best(p=>[88,89].includes(p.id)&&(p.id===88)===!r.cool)];
+else{const ok=p=>isAcc(p)&&!(eth(a)&&[0,2,5,7].includes(p.id));
+const b=isAcc(a)?best(isMain):a.cat==='Sarees'?best(ok):eth(a)?best(p=>p.cat==='Bottoms'&&(p.tags.includes('ethnic')||a.tags.includes('men')&&p.id===27)):/Dresses|Sets/.test(a.cat)?best(p=>/Jackets|Bags/.test(p.cat)||p.tags.includes('layer')):best(p=>p.cat==='Bottoms'&&!p.tags.includes('ethnic')||(r.warm&&p.cat==='Jackets'));L=[a,b,best(ok),best(ok)]}
+L=L.filter(Boolean);const day=r.tags.find(x=>x in DAY);
+return{title:day?`Ready for ${DAY[day]}`:'A look to start from',
+note:`Matched on ${[...r.tags,...r.cols,r.max?'a '+MONEY(r.max)+' budget':''].filter(Boolean).join(', ')||'our most versatile pieces'}. Swap anything you’re not sure about.`,items:L.map(p=>({id:p.id,why:`${p.col[0].toUpperCase()+p.col.slice(1)}, good for ${p.tags.filter(x=>x in DAY||/casual|festive|smart|cosy|winter|summer/.test(x)).slice(0,2).join(' and ')||'every day'}`})),by:'rules'}};
 const valid=o=>{const seen=new Set(),items=(Array.isArray(o?.items)?o.items:[]).filter(i=>by(i?.id)&&!seen.has(+i.id)&&seen.add(+i.id)).slice(0,4).map(i=>({id:+i.id,why:String(i.why||'').slice(0,90)}));return items.length>1?{title:String(o.title||'Your look').slice(0,70),note:String(o.note||'').slice(0,320),items,by:'ai'}:null};
 
 /* ---------- The look ---------- */
@@ -286,11 +332,11 @@ if(me!==turn)return;
 if(!out){out=localLook(ask+' '+(change||''),lead,change==='Something different'?prev.items.map(i=>i.id):[]);if(ai)out.note=why(err)+' '+out.note}
 S.look={...out,ask};sec.classList.remove('busy');drawLook()};
 $('#ask').onsubmit=e=>{e.preventDefault();const v=$('#plan').value.trim();if(v)style(v);else $('#plan').focus()};
-$('#ideas').innerHTML=['Dost ki shaadi, budget ₹4,000','First day at a new job','Cold morning safari in Dudhwa','Diwali dinner at home'].map(t=>`<button class="chip" data-idea="${esc(t)}">${esc(t)}</button>`).join('');
+$('#ideas').innerHTML=['Sister ki shaadi, budget ₹4,000','Diwali kurta for my husband','Cold morning safari in Dudhwa','Birthday party outfit for my daughter'].map(t=>`<button class="chip" data-idea="${esc(t)}">${esc(t)}</button>`).join('');
 $('#tweaks').innerHTML=['Dressier','More relaxed','Warmer','Under ₹2,000'].map(t=>`<button class="chip" data-tw="${t}">${t}</button>`).join('');
 $('#again').onclick=()=>style(S.look.ask,{change:'Something different'});
-$('#addall').onclick=()=>{const z=sizeFor();S.look.items.forEach(i=>put(i.id,by(i.id).one?'One size':z));toast(`Added ${S.look.items.length} pieces. Clothes are in ${z}, change it in your bag.`)};
-const swap=k=>{const cur=by(S.look.items[k].id),have=S.look.items.map(i=>i.id),r=read(S.look.ask),same=p=>cur.one?p.one:isMain(cur)?isMain(p):p.cat===cur.cat||p.cat==='Trousers'||p.cat==='Jackets';
+$('#addall').onclick=()=>{S.look.items.forEach(i=>put(i.id,defSize(by(i.id))));toast(`Added ${S.look.items.length} pieces. You can change sizes in your bag.`)};
+const swap=k=>{const cur=by(S.look.items[k].id),have=S.look.items.map(i=>i.id),r=read(S.look.ask),g=cur.tags.filter(x=>SEX.includes(x)),same=p=>!clash(p,g)&&(cur.cat==='Kids'?p.cat==='Kids'&&p.one===cur.one:p.cat!=='Kids'&&sameA(p)),sameA=p=>cur.acc?p.acc:isMain(cur)?isMain(p):p.cat===cur.cat||p.cat==='Bottoms'||p.cat==='Jackets';
 (S.seen||={})[k]=[...(S.seen[k]||[]),cur.id];let c=P.filter(p=>same(p)&&!have.includes(p.id)&&!S.seen[k].includes(p.id));if(!c.length){S.seen[k]=[cur.id];c=P.filter(p=>same(p)&&!have.includes(p.id))}
 const n=c.sort((a,b)=>score(b,r)-score(a,r))[0];if(!n)return;S.look.items[k]={id:n.id,why:`Swapped in for the ${cur.name.toLowerCase()}`};drawLook();$(`[data-swap="${k}"]`).focus()};
 
@@ -315,13 +361,16 @@ const h12=h=>`${h%12||12} ${h<12?'am':'pm'}`,ist=()=>{const [h,m]=new Intl.DateT
 const door=()=>{const h=ist();$('#open').textContent=h>=SHOP.open&&h<SHOP.close?`Open now until ${h12(SHOP.close)}`:`Closed now, opens ${h<SHOP.open?'today':'tomorrow'} at ${h12(SHOP.open)}`};door();setInterval(door,60000);
 $('#adr').textContent=SHOP.address;$('#hrs').textContent=`Every day, ${h12(SHOP.open)} to ${h12(SHOP.close)}`;$('#tel').textContent=SHOP.phone;$('#map').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(SHOP.address);
 
+const low=c=>MONEY(Math.min(...P.filter(p=>c.includes(p.cat)).map(p=>p.price)));
+$('#types').innerHTML=[['Kurtas','Kurtas',40,'blush'],['Sarees','Sarees',61,'butter'],['Kids','Kidswear',82,'mint'],['Tops','Tops and tees',33,'sky']].map(([c,n,id,f])=>`<button data-go="${c}" style="--f:var(--${f})">${fig(by(id))}<b>${n}<small>From ${low([c])}</small></b></button>`).join('');
+
 /* ---------- Shop with plain-language search ---------- */
 const heart='<svg class="ic" viewBox="0 0 24 24"><path d="M12 20S4 15 4 9a4.3 4.3 0 0 1 8-2 4.3 4.3 0 0 1 8 2c0 6-8 11-8 11z"/></svg>';
-$('#cats').innerHTML=['All','Tops','Shirts','Knitwear','Jackets','Dresses','Trousers','Bags','Accessories','Saved'].map(c=>`<button class="chip" data-cat="${c}">${c}</button>`).join('');
+$('#cats').innerHTML=['All','Kurtas','Sarees','Kids','Tops','Shirts','Knitwear','Jackets','Dresses','Bottoms','Bags','Accessories','Saved'].map(c=>`<button class="chip" data-cat="${c}">${c}</button>`).join('');
 const grid=()=>{document.querySelectorAll('[data-cat]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat===S.cat));
 let L=P.filter(p=>S.cat==='All'||(S.cat==='Saved'?saved.has(p.id):p.cat===S.cat));const q=S.q.trim();
 if(q){const r=read(q),lit=P.filter(p=>p.name.toLowerCase().includes(q.toLowerCase())).map(p=>p.id),any=r.tags.length||r.cols.length||r.cats.length||r.names.length||r.warm;
-L=L.filter(p=>(!r.max||p.price<=r.max)&&(!r.min||p.price>=r.min)&&(lit.includes(p.id)||(any||r.max||r.min)&&(!r.cols.length||r.cols.includes(p.col))&&(!r.cats.length||r.cats.includes(p.cat)||r.names.includes(p.id))&&(!r.warm||p.warm>=3)&&(!r.tags.length||r.tags.some(t=>p.tags.includes(t))||r.warm))).sort((a,b)=>score(b,r)-score(a,r));
+L=L.filter(p=>(!r.max||p.price<=r.max)&&(!r.min||p.price>=r.min)&&(lit.includes(p.id)||(any||r.max||r.min)&&(!r.cols.length||r.cols.includes(p.col))&&!clash(p,r.tags)&&(!r.cats.length||(r.cats.includes('Kids')?p.cat==='Kids'&&(r.cats.length<2||p.name.toLowerCase().split(/\W+/).some(n=>r.cats.some(c=>c!=='Kids'&&CATS[c].split(' ').includes(n)))):r.cats.includes(p.cat)||r.names.includes(p.id)))&&(!r.warm||p.warm>=3)&&(r.tags.every(t=>SEX.includes(t))||r.tags.some(t=>!SEX.includes(t)&&p.tags.includes(t))||r.warm))).sort((a,b)=>score(b,r)-score(a,r));
 const u=[...r.cats.map(c=>c.toLowerCase()),...r.cols,...r.tags,r.warm&&'warm layers',r.max&&'up to '+MONEY(r.max),r.min&&'over '+MONEY(r.min)].filter(Boolean);
 $('#und').innerHTML=u.length?`Understood: <b>${u.map(esc).join(', ')}</b>. ${L.length} ${L.length===1?'piece':'pieces'}.`:`${L.length} ${L.length===1?'piece':'pieces'} for “${esc(q)}”.`}
 else $('#und').textContent=`${L.length} ${L.length===1?'piece':'pieces'}, all below their original price.`;
@@ -351,23 +400,24 @@ const ids=[...new Set((o.ids||[]).map(Number))].filter(by).slice(0,3);if(!ids.le
 catch(e){n.textContent=!ai||!aiImg?'AI photo matching isn’t available in this view. Colour matching still works: tap a colour above.':e?.code==='rate_limited'?'The AI is busy. Try again in a minute, or tap a colour above.':'The AI couldn’t read that photo. Tap a colour above instead.'}b.disabled=false};
 
 /* ---------- Taste ---------- */
-const TN={bright:'Colourful',minimal:'Minimal',cosy:'Cosy',smart:'Polished',casual:'Relaxed'};
+const TN={ethnic:'Traditional',bright:'Colourful',minimal:'Minimal',cosy:'Cosy',smart:'Polished',casual:'Relaxed'};
 const learn=(p,n)=>{for(const t of [...p.tags,p.col])S.taste[t]=(S.taste[t]||0)+n;store()};
-const PAIRS=[[34,37],[30,33],[19,25],[8,0],[36,31],[24,32],[27,35],[4,7],[29,1],[28,22]];
+const PAIRS=[[40,60],[49,44],[62,34],[71,23],[34,37],[30,33],[19,25],[8,0],[36,31],[24,32],[27,35],[4,7],[29,1],[28,22]];
 const taste=()=>{const [a,b]=PAIRS[S.pair%PAIRS.length].map(by);$('#vs').innerHTML=[a,b].map((p,k)=>`<button data-vs="${p.id},${k?a.id:b.id}" style="--f:${p.f}">${fig(p)}${esc(p.name)}</button>`).join('');
 const v=Object.keys(TN).map(t=>Math.max(0,S.taste[t]||0)),m=Math.max(4,...v);$('#tb').innerHTML=Object.keys(TN).map((t,i)=>`<span>${TN[t]}</span><i style="--w:${v[i]/m*100}%"></i>`).join('');
 const like=p=>p.tags.reduce((s,t)=>s+(S.taste[t]||0),0)/p.tags.length+(S.taste[p.col]||0)*.6;
-$('#fyh').textContent=S.picks?`Picked for you after ${S.picks} ${S.picks===1?'choice':'choices'}`:'Popular starting points';$('#fy').innerHTML=(S.picks?[...P].sort((a,b)=>like(b)-like(a)):[25,8,36,33].map(by)).slice(0,4).map(mini).join('')};
+$('#fyh').textContent=S.picks?`Picked for you after ${S.picks} ${S.picks===1?'choice':'choices'}`:'Popular starting points';$('#fy').innerHTML=(S.picks?[...P].sort((a,b)=>like(b)-like(a)):[40,60,82,25].map(by)).slice(0,4).map(mini).join('')};
 
 /* ---------- Piece details, size finder ---------- */
 const cm=c=>`${c} cm (${Math.round(c/2.54)} in)`;
 const sizeFor=()=>{const c=S.chest+S.ease-8;return c<86?'XS':c<94?'S':c<102?'M':c<110?'L':'XL'};
-let Q=null;const quick=()=>{const p=by(Q.id),z=sizeFor(),with_=localLook(p.tags.slice(0,2).join(' '),p.id).items.slice(1).map(i=>by(i.id));
+const defSize=p=>p.one?oneName(p):p.cat==='Kids'?p.sizes[2]:sizeFor();
+let Q=null;const quick=()=>{const p=by(Q.id),z=defSize(p),with_=localLook(p.tags.slice(0,2).join(' '),p.id).items.slice(1).map(i=>by(i.id));
 $('#qv').innerHTML=`<button class="rnd x" data-close aria-label="Close"><svg class="ic" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="q"><div class="pht"><img src="img/${p.id}.webp" alt="${esc(p.name)}"></div><div class="t">
 <div style="padding-right:44px"><h2 style="font-size:32px">${esc(p.name)}</h2><div class="pr" style="font-size:20px;margin-top:8px"><b>${MONEY(p.price)}</b><s>${MONEY(p.was)}</s><em>${Math.round(100-100*p.price/p.was)}% off</em></div></div>
-${p.one?'':`<div class="fit"><b>Your best size is <span id="fz">${z}</span></b><label for="chest">Chest <span id="cv">${cm(S.chest)}</span></label><input type="range" id="chest" min="76" max="124" value="${S.chest}"><div class="opts">${[['Snug',2],['Regular',8],['Loose',14]].map(([n,e])=>`<button class="chip" style="background:${S.ease===e?'':'#fff'}" id="ez${e}" data-ease="${e}" aria-pressed="${S.ease===e}">${n}</button>`).join('')}</div></div>
-<div class="opts">${SIZES.map(s=>`<button class="chip" id="s${s}" data-size="${s}" aria-pressed="${(Q.s||z)===s}">${s}</button>`).join('')}</div>`}
-<button class="btn" id="add">Add to bag</button><button class="btn alt" id="styl">Build a look around this</button><div><b>Goes with</b><div class="mini" style="margin-top:8px">${with_.map(mini).join('')}</div></div></div></div>`};
+${p.one?`<p>${oneName(p)}</p>`:`${p.cat==='Kids'?'':`<div class="fit"><b>Your best size is <span id="fz">${z}</span></b><label for="chest">Chest <span id="cv">${cm(S.chest)}</span></label><input type="range" id="chest" min="76" max="124" value="${S.chest}"><div class="opts">${[['Snug',2],['Regular',8],['Loose',14]].map(([n,e])=>`<button class="chip" style="background:${S.ease===e?'':'#fff'}" id="ez${e}" data-ease="${e}" aria-pressed="${S.ease===e}">${n}</button>`).join('')}</div></div>`}
+<div class="opts">${p.sizes.map(s=>`<button class="chip" id="z${s.replace(/\W/g,'')}" data-size="${s}" aria-pressed="${(Q.s||z)===s}">${s}</button>`).join('')}</div>`}
+<button class="btn" id="add">Add to bag</button><button class="btn alt" id="styl">Build a look around this</button><div>${p.id>=60&&p.id<85?'<p style="font-size:15px;color:var(--soft)">Demo image, rendered from a photo of real Indian fabric.</p>':''}<b>Goes with</b><div class="mini" style="margin-top:8px">${with_.map(mini).join('')}</div></div></div></div>`};
 const showQ=id=>{Q={id:+id};learn(by(id),.5);quick();const d=$('#qv');if(!d.open)d.showModal();d.scrollTop=0};
 $('#qv').addEventListener('input',e=>{if(e.target.id==='chest'){S.chest=+e.target.value;Q.s='';$('#cv').textContent=cm(S.chest);$('#fz').textContent=sizeFor();document.querySelectorAll('[data-size]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.size===sizeFor()));store();snap()}});
 
@@ -377,7 +427,7 @@ const count=()=>$('#cnt').textContent=bag.reduce((t,b)=>t+b.n,0);
 const put=(id,s)=>{const b=bag.find(b=>b.id===+id&&b.s===s);b?b.n++:bag.push({id:+id,s,n:1});learn(by(id),2);store();count();if(!calm)$('#bagb').animate([{transform:'scale(1)'},{transform:'scale(1.12)'},{transform:'scale(1)'}],320)};
 const order=()=>`Hello Hemline, I’d like to order:\n${bag.map(b=>`${b.n} x ${by(b.id).name}, ${b.s}, ${MONEY(by(b.id).price*b.n)}`).join('\n')}\nTotal: ${MONEY(bag.reduce((t,b)=>t+by(b.id).price*b.n,0))}`;
 const showBag=()=>{const T=k=>bag.reduce((t,b)=>t+by(b.id)[k]*b.n,0);
-$('#rows').innerHTML=(gone?`<div class="row" style="grid-template-columns:1fr auto"><span>Removed ${esc(by(gone.b.id).name)}</span><button class="lnk" id="undo">Undo</button></div>`:'')+(bag.map((b,k)=>{const p=by(b.id);return `<div class="row" style="--f:${p.f}">${fig(p)}<div><b>${esc(p.name)}</b><br>${p.one?'One size':`<select id="bs${k}" data-bs="${k}" aria-label="Size" style="border:1px solid var(--line);border-radius:10px;background:#fff;height:36px;font-size:16px">${SIZES.map(s=>`<option ${s===b.s?'selected':''}>${s}</option>`).join('')}</select>`}${b.n>1?' × '+b.n:''}<br><button class="lnk" data-rm="${k}" aria-label="Remove ${esc(p.name)}">Remove</button></div><b>${MONEY(p.price*b.n)}</b></div>`}).join('')||'<p style="padding-block:20px">Your bag is empty. Tell the stylist your plans and we’ll start you off.</p>');
+$('#rows').innerHTML=(gone?`<div class="row" style="grid-template-columns:1fr auto"><span>Removed ${esc(by(gone.b.id).name)}</span><button class="lnk" id="undo">Undo</button></div>`:'')+(bag.map((b,k)=>{const p=by(b.id);return `<div class="row" style="--f:${p.f}">${fig(p)}<div><b>${esc(p.name)}</b><br>${p.one?oneName(p):`<select id="bs${k}" data-bs="${k}" aria-label="Size" style="border:1px solid var(--line);border-radius:10px;background:#fff;height:36px;font-size:16px">${p.sizes.map(s=>`<option ${s===b.s?'selected':''}>${s}</option>`).join('')}</select>`}${b.n>1?' × '+b.n:''}<br><button class="lnk" data-rm="${k}" aria-label="Remove ${esc(p.name)}">Remove</button></div><b>${MONEY(p.price*b.n)}</b></div>`}).join('')||'<p style="padding-block:20px">Your bag is empty. Tell the stylist your plans and we’ll start you off.</p>');
 $('#pay').innerHTML=bag.length?`<div><span>You save</span><b>${MONEY(T('was')-T('price'))}</b></div><div class="num"><span>Total</span><span>${MONEY(T('price'))}</span></div><a class="btn" id="wa" target="_blank" rel="noopener" href="https://wa.me/${SHOP.whatsapp}?text=${encodeURIComponent(order())}">Order on WhatsApp</a>${SHOP.whatsapp?'':'<p style="font-size:15px">Demo: no shop number is set yet, so WhatsApp will ask you who to send it to.</p>'}`:'<button class="btn" data-close>Keep looking</button>'};
 $('#bagb').onclick=()=>{gone=null;showBag();$('#bag').showModal()};
 
@@ -419,16 +469,17 @@ else if(d.hex)near(d.hex);
 else if(d.vs){const [a,b]=d.vs.split(',').map(by);learn(a,2);learn(b,-.7);S.picks++;S.pair++;store();taste()}
 else if(d.ease){S.ease=+d.ease;Q.s='';store();keep(quick)}
 else if(d.size){Q.s=d.size;keep(quick)}
-else if(t.id==='add'){const p=by(Q.id),s=p.one?'One size':Q.s||sizeFor();put(p.id,s);$('#qv').close();toast(`${p.name} is in your bag`)}
+else if(t.id==='add'){const p=by(Q.id),s=Q.s||defSize(p);put(p.id,s);$('#qv').close();toast(`${p.name} is in your bag`)}
 else if(t.id==='styl'){const p=by(Q.id);$('#qv').close();style(`Something built around the ${p.name.toLowerCase()}`,{lead:p.id})}
 else if(d.rm){const k=+d.rm;gone={b:bag[k],k};bag.splice(k,1);store();count();showBag();$('#undo').focus()}
 else if(t.id==='undo'){bag.splice(gone.k,0,gone.b);gone=null;store();count();showBag()}
+else if(d.go){S.q=$('#q').value='';S.cat=d.go;S.all=true;grid();$('#shop').scrollIntoView({behavior:calm?'auto':'smooth'})}
 else if(d.find){S.q=$('#q').value=d.find;S.cat='All';grid();$('#shop').scrollIntoView({behavior:calm?'auto':'smooth'})}
 snap()});
 $('#bag').addEventListener('change',e=>{const k=e.target.dataset.bs;if(k){bag[k].s=e.target.value;store();showBag()}});
 
 const start=d=>{const {plan,open,...s}=d||{};Object.assign(S,s);$('#plan').value=plan||'';$('#q').value=S.q;
-S.look||={ask:'Dinner on a rooftop, warm evening',title:'White dress, brass and denim',note:'A clean white dress lets the brass earrings do the talking. Take the overshirt for when the breeze picks up.',items:[{id:36,why:'Light enough for a warm night'},{id:4,why:'The statement piece'},{id:8,why:'Deep navy grounds the white'},{id:23,why:'Over the shoulders after dark'}],example:true};
+S.look||={ask:'Cousin’s sangeet, something bright',title:'Fuchsia, gold and brass',note:'The brocade kurta carries the colour, so the trousers and jewellery stay gold. Easy to dance in, too.',items:[{id:40,why:'Bright brocade, made for a sangeet'},{id:4,why:'Picks up the gold in the weave'},{id:51,why:'Slim gold trousers'},{id:8,why:'Holds your phone and a spare dupatta'}],example:true};
 drawLook();grid();taste();count();const im=$('#phi');im.complete&&im.naturalWidth?usePhoto():im.addEventListener('load',usePhoto,{once:true});if(open)openChat(true)};
 const hot=window.claude?.hot;hot?.ready?hot.ready(start):start(hot?.data);
 }

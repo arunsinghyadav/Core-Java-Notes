@@ -1,2 +1,8 @@
 Photos: Google Shrine demo images (pub.dev package shrine_images 2.0.2), Apache License 2.0, see LICENSE.
 Changed: converted to WebP; files ending in "c" have the background removed.
+
+Images 40-52 and 85-90: Amazon Berkeley Objects dataset, (c) Amazon.com, CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). Changed: resized, converted, background removed.
+Images 60-64, 70-71 and 80-84: renders made for this demo using fabric photos from the same dataset.
+silk.webp: flutter_gallery_assets 1.0.2, (c) The Chromium Authors, BSD 3-Clause:
+https://pub.dev/packages/flutter_gallery_assets/license

@@ -8,3 +8,4 @@ silk.webp: flutter_gallery_assets 1.0.2, (c) The Chromium Authors, BSD 3-Clause:
 https://pub.dev/packages/flutter_gallery_assets/license
 Images 100-125 and the numbered extra views (41-1, 42-1 and so on): Amazon Berkeley Objects, CC BY 4.0. Changed: resized and converted.
 logo.svg, lucknow.svg, dudhwa.svg and hero-w/hero-m (video and poster): made for Moon Styling. The sarees in the video are the renders 60, 61 and 64.
+bg-*.webp, c-*.webp, s-*.webp and night.mp4: made from the three scene pictures supplied by the shop owner.

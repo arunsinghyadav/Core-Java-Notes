@@ -1,0 +1,2 @@
+Photos: Google Shrine demo images (pub.dev package shrine_images 2.0.2), Apache License 2.0, see LICENSE.
+Changed: converted to WebP; files ending in "c" have the background removed.
